@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theerthamalai Highway Land</title>
+<meta name="description" content="About 10.30 acres with around 650 feet of frontage on the Harur–Tiruvannamalai highway at Theerthamalai, facing the sacred hill.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Hind+Madurai:wght@400;500;600&family=Noto+Serif+Tamil:wght@400;500;600&display=swap">
+<style>
+/* Layout concept: one journey, road → land → hill. The 650-ft frontage is a surveyor's tape you scroll along; the hill to the east is where the sun comes up. Single dusk look by design. */
+:root{
+  --night:#0e1411;      /* coconut-shade black-green */
+  --night-2:#16201b;
+  --stone:#efe8db;      /* granite-dust text */
+  --monsoon:#aab6b3;    /* overcast sky grey */
+  --laterite:#d0643a;   /* red earth of the road shoulders */
+  --paddy:#a9c46a;      /* young paddy green */
+  --line:rgba(239,232,219,.16);
+  --f-display:"Marcellus","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --f-body:"Hanken Grotesk","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --f-ta:"Hind Madurai","Noto Sans Tamil","Latha",sans-serif;
+  --gut-l:max(16px,env(safe-area-inset-left,0px));
+  --gut-r:max(16px,env(safe-area-inset-right,0px));
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--stone);font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--night)}
+a{color:inherit}
+img,video,canvas,svg{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding-left:var(--gut-l);padding-right:var(--gut-r)}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;text-wrap:balance;margin:0;letter-spacing:.005em}
+h2{font-size:clamp(2rem,5.2vw,3.6rem);line-height:1.05}
+p{margin:0}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--laterite)}
+.ta{font-family:var(--f-ta);font-weight:500}
+.muted{color:var(--monsoon)}
+:focus-visible{outline:2px solid var(--laterite);outline-offset:3px;border-radius:4px}
+
+/* NAV */
+.nav{position:fixed;z-index:50;top:env(safe-area-inset-top,0px);left:0;right:0;padding:14px var(--gut-r) 14px var(--gut-l);display:flex;justify-content:space-between;align-items:center;gap:16px;transition:background .4s,backdrop-filter .4s}
+.nav.solid{background:rgba(14,20,17,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--f-display);font-size:1.05rem;letter-spacing:.08em}
+.brand svg{width:30px;height:30px}
+.nav nav{display:flex;gap:22px;align-items:center;font-size:.86rem}
+.nav nav a.l{text-decoration:none;opacity:.8}
+.nav nav a.l:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;border:1px solid var(--stone);background:var(--stone);color:var(--night);font-weight:600;font-size:.92rem;text-decoration:none;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--stone);border-color:rgba(239,232,219,.45)}
+.btn.ghost:hover{background:rgba(239,232,219,.08)}
+.btn.earth{background:var(--laterite);border-color:var(--laterite);color:#1a0c06}
+.btn .arr{transition:transform .25s}.btn:hover .arr{transform:translateX(3px)}
+@media (max-width:760px){.nav nav a.l{display:none}}
+
+/* HERO */
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(26px) brightness(.45);transform:scale(1.08);z-index:-3}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:-2}
+@media (max-aspect-ratio:1/1){.hero video{object-fit:cover}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(14,20,17,.55) 0%,rgba(14,20,17,0) 30%,rgba(14,20,17,.15) 55%,rgba(14,20,17,.94) 100%)}
+.hero-in{width:100%;padding-block:150px 56px}
+.hero h1{font-size:clamp(3.2rem,12.5vw,10rem);line-height:.9;letter-spacing:-.01em}
+.hero h1 .ch{display:inline-block;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}
+.hero .tamil{font-family:var(--f-ta);font-size:clamp(1.2rem,3vw,1.9rem);color:var(--paddy);margin-top:10px;animation:fade 1.4s .7s both}
+.hero .lede{max-width:34ch;font-size:clamp(1.05rem,2.1vw,1.3rem);margin-top:22px;color:#f6f1e7;animation:fade 1.2s .9s both}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;animation:fade 1.2s 1.1s both}
+@keyframes rise{from{transform:translateY(.45em) rotate(2deg);opacity:.0}to{transform:none;opacity:1}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+.ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;font-family:var(--f-mono);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--monsoon);background:var(--night)}
+.ticker .run{display:inline-flex;gap:48px;padding:14px 24px;animation:tick 38s linear infinite}
+.ticker b{color:var(--stone);font-weight:500}
+.ticker i{color:var(--laterite);font-style:normal}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* FACTS */
+.facts{padding-block:90px 70px}
+.facts-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:40px}
+.fact{background:var(--night);padding:28px 22px 24px;min-width:0}
+.fact .n{font-family:var(--f-display);font-size:clamp(2.4rem,5vw,3.4rem);line-height:1}
+.fact .n small{font-size:.42em;letter-spacing:.06em;margin-left:4px;color:var(--monsoon)}
+.fact .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--laterite);margin-top:14px}
+.fact .d{color:var(--monsoon);font-size:.92rem;margin-top:6px}
+.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
+.intro p{font-size:1.12rem;max-width:58ch;color:#e3dccf}
+@media (max-width:900px){.facts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:1fr;gap:20px}}
+
+/* FRONTAGE SCRUB */
+.tape{position:relative;height:340vh}
+.tape .stick{position:sticky;top:0;height:100vh;overflow:hidden;isolation:isolate}
+.tape .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(24px) brightness(.42);transform:scale(1.08);z-index:-3}
+.tape canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.tape .stick::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,20,17,.85),rgba(14,20,17,.35) 28%,rgba(14,20,17,.05) 45%,rgba(14,20,17,.1) 60%,rgba(14,20,17,.9))}
+.tape-head{position:absolute;top:calc(84px + env(safe-area-inset-top,0px));left:0;right:0}
+.tape-head h2{max-width:14ch}
+.ruler{position:absolute;left:0;right:0;bottom:calc(46px + env(safe-area-inset-bottom,0px))}
+.count{display:flex;align-items:baseline;gap:14px;font-family:var(--f-display);margin-bottom:16px}
+.count .ft{font-size:clamp(3.6rem,11vw,7.5rem);line-height:.9;font-variant-numeric:tabular-nums}
+.count .u{font-family:var(--f-mono);font-size:.9rem;letter-spacing:.14em;color:var(--monsoon)}
+.track{position:relative;height:46px;border-top:2px solid var(--stone)}
+.track .fill{position:absolute;left:0;top:-2px;height:2px;background:var(--laterite);width:0;box-shadow:0 0 18px rgba(208,100,58,.8)}
+.track .ticks{position:absolute;inset:0;display:flex;justify-content:space-between}
+.track .t{position:relative;width:1px;height:12px;background:var(--stone);opacity:.7}
+.track .t.maj{height:22px;opacity:1}
+.track .t span{position:absolute;top:26px;left:50%;transform:translateX(-50%);font-family:var(--f-mono);font-size:.7rem;color:var(--monsoon);white-space:nowrap}
+.track .car{position:absolute;top:-17px;left:0;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:var(--laterite);display:grid;place-items:center;box-shadow:0 0 0 6px rgba(208,100,58,.25)}
+.track .car::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--night)}
+.tape-note{font-family:var(--f-mono);font-size:.74rem;color:var(--monsoon);margin-top:34px;letter-spacing:.04em}
+@media (max-width:640px){.track .t:not(.maj) {display:none}.track .t span{font-size:.62rem}}
+
+/* HILL / SUN */
+.legend{position:relative;height:320vh;background:#070a12}
+.legend .stick{position:sticky;top:0;height:100vh;overflow:hidden}
+.legend canvas{position:absolute;inset:0;width:100%;height:100%}
+.legend .rama{position:absolute;pointer-events:none;overflow:visible;opacity:0;transition:opacity .2s}
+.legend .copy{position:absolute;left:0;right:0;top:calc(90px + env(safe-area-inset-top,0px))}
+.legend .beats{position:relative;min-height:12em}
+.legend .beat{position:absolute;inset:0 auto auto 0;max-width:30ch;opacity:0;transform:translateY(18px);transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.legend .beat.on{opacity:1;transform:none}
+.legend .beat p{margin-top:14px;color:#dfe6ea;font-size:1.06rem;max-width:40ch;text-shadow:0 1px 16px rgba(0,0,0,.6)}
+.legend h2{text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.legend .eyebrow{color:#8fc9df}
+.legend .stepper{position:absolute;right:var(--gut-r);top:50%;transform:translateY(-50%);display:grid;gap:10px}
+.legend .stepper i{display:block;width:3px;height:34px;border-radius:2px;background:rgba(239,232,219,.2);transition:background .4s}
+.legend .stepper i.on{background:#8fc9df}
+.legend .cred{position:absolute;left:var(--gut-l);bottom:calc(26px + env(safe-area-inset-bottom,0px));font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;color:rgba(223,230,234,.6)}
+.hill{position:relative;height:260vh;background:var(--night)}
+.hill .stick{position:sticky;top:0;height:100vh;overflow:hidden}
+.hill canvas{position:absolute;inset:0;width:100%;height:100%}
+.hill .copy{position:absolute;left:0;right:0;top:calc(90px + env(safe-area-inset-top,0px))}
+.hill .copy p{max-width:44ch;margin-top:18px;color:#efe8db;font-size:1.08rem;text-shadow:0 1px 18px rgba(0,0,0,.45)}
+.clock{position:absolute;right:var(--gut-r);bottom:calc(36px + env(safe-area-inset-bottom,0px));font-family:var(--f-mono);font-size:.8rem;letter-spacing:.12em;text-align:right;color:var(--stone)}
+.clock b{display:block;font-family:var(--f-display);font-size:2.4rem;letter-spacing:0;font-weight:400}
+.compass{position:absolute;left:var(--gut-l);bottom:calc(36px + env(safe-area-inset-bottom,0px));font-family:var(--f-mono);font-size:.72rem;letter-spacing:.16em;color:var(--stone);display:flex;align-items:center;gap:10px}
+.compass svg{width:44px;height:44px}
+
+/* HERITAGE */
+.heritage{padding-block:110px 90px}
+.her{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px}
+.her div{border-top:1px solid var(--line);padding-top:18px;min-width:0}
+.her h3{font-size:1.45rem}
+.her p{color:var(--monsoon);margin-top:10px;font-size:.98rem}
+.src{margin-top:34px;font-size:.84rem;color:var(--monsoon)}
+.src a{color:var(--stone)}
+@media (max-width:860px){.her{grid-template-columns:1fr}}
+
+/* FUTURES */
+.futures{padding-block:40px 110px}
+.fut{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
+.card{position:relative;border-radius:26px;overflow:hidden;min-height:460px;display:flex;align-items:flex-end;isolation:isolate;border:1px solid var(--line)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.04);transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.card:hover img{transform:scale(1.12)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,20,17,.05),rgba(14,20,17,.92) 75%)}
+.card .in{padding:28px;min-width:0}
+.card h3{font-size:clamp(1.7rem,3.4vw,2.3rem)}
+.card ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.card li{font-size:.82rem;padding:6px 12px;border-radius:999px;border:1px solid rgba(239,232,219,.32);background:rgba(14,20,17,.35)}
+@media (max-width:860px){.fut{grid-template-columns:1fr}.card{min-height:380px}}
+
+/* PLAN */
+.plan{padding-block:100px;background:var(--night-2);border-block:1px solid var(--line)}
+.plan-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+.plan-grid>*{min-width:0}
+.toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;margin-top:26px;gap:4px}
+.toggle button{font:inherit;font-size:.88rem;border:0;background:transparent;color:var(--stone);padding:9px 16px;border-radius:999px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--stone);color:var(--night);font-weight:600}
+.plan svg text{font-family:var(--f-mono)}
+.plan .cap{font-size:.8rem;color:var(--monsoon);margin-top:14px}
+#parcel{transition:opacity .6s, transform .6s;transform-origin:center}
+@media (max-width:900px){.plan-grid{grid-template-columns:1fr}}
+
+/* GALLERY */
+.gallery{padding-block:100px 40px}
+.g-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.g-btns{display:flex;gap:8px}
+.g-btns button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--stone);font-size:1.1rem;cursor:pointer}
+.g-btns button:hover{background:rgba(239,232,219,.08)}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px var(--gut-r) 26px var(--gut-l);scrollbar-width:none;cursor:grab}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{margin:0;flex:0 0 min(78vw,560px);scroll-snap-align:center;border-radius:18px;overflow:hidden;position:relative;aspect-ratio:16/9;background:var(--night-2)}
+.strip figure img,.strip figure video{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.strip figure:hover img{transform:scale(1.05)}
+.strip figcaption{position:absolute;left:12px;bottom:10px;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;background:rgba(14,20,17,.6);padding:4px 9px;border-radius:999px}
+.strip button.open{all:unset;position:absolute;inset:0;cursor:zoom-in}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1400px)}
+dialog::backdrop{background:rgba(6,9,8,.88);backdrop-filter:blur(6px)}
+dialog img{border-radius:12px;max-height:84vh;width:auto}
+dialog .x{position:absolute;top:10px;right:10px;width:42px;height:42px;border-radius:50%;border:0;background:var(--stone);color:var(--night);font-size:1.2rem;cursor:pointer}
+
+/* ENQUIRE */
+.enq{padding-block:110px 80px;position:relative;overflow:hidden}
+.enq h2{font-size:clamp(2.4rem,7vw,5.4rem);max-width:13ch}
+.enq-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;margin-top:40px;align-items:start}
+.enq-grid>*{min-width:0}
+.callcard{border:1px solid var(--line);border-radius:22px;padding:26px;background:var(--night-2)}
+.lines{display:grid;gap:6px;margin-bottom:20px}.line{display:flex;flex-direction:column;text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}.line:last-child{border-bottom:0}.line:hover .phone{color:var(--laterite)}.wa .eyebrow{color:var(--paddy)}
+.phone{font-family:var(--f-display);font-size:clamp(1.7rem,4.4vw,2.4rem);letter-spacing:.02em;margin-top:2px;font-variant-numeric:tabular-nums;transition:color .25s}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.toast{font-family:var(--f-mono);font-size:.78rem;color:var(--paddy);margin-top:12px;min-height:1.2em}
+.enq ul{padding-left:18px;color:#e3dccf;margin:18px 0 0}
+.enq li{margin:6px 0}
+@media (max-width:860px){.enq-grid{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding-block:34px calc(34px + env(safe-area-inset-bottom,0px));font-size:.8rem;color:var(--monsoon)}
+footer .wrap{display:grid;gap:12px}
+footer p{max-width:110ch}
+
+
+/* language toggle + Tamil typography */
+.lang{font:600 .86rem/1 var(--f-ta);color:var(--stone);background:transparent;border:1px solid rgba(239,232,219,.45);border-radius:999px;padding:10px 14px;cursor:pointer;transition:background .25s,color .25s}
+.lang:hover{background:var(--stone);color:var(--night)}
+html[lang=ta] body{font-family:var(--f-ta);font-size:16.5px;line-height:1.75}
+html[lang=ta] h1,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] .fact .n,html[lang=ta] .phone{font-family:"Noto Serif Tamil",var(--f-ta);font-weight:500}
+html[lang=ta] .lang{font-family:var(--f-body)}
+html[lang=ta] h2{font-size:clamp(1.6rem,4.2vw,2.9rem);line-height:1.3}
+html[lang=ta] .hero h1{font-size:clamp(2.6rem,10vw,7.4rem);line-height:1.15;letter-spacing:0}
+html[lang=ta] .hero .tamil{font-family:var(--f-body)}
+html[lang=ta] .eyebrow,html[lang=ta] .fact .k,html[lang=ta] .ticker,html[lang=ta] .tape-note,html[lang=ta] .strip figcaption,html[lang=ta] .compass,html[lang=ta] .clock span,html[lang=ta] .count .u{font-family:var(--f-ta);letter-spacing:.02em;text-transform:none}
+html[lang=ta] .eyebrow{font-size:.86rem;font-weight:600}
+html[lang=ta] .fact .n small{font-size:.38em}
+html[lang=ta] .plan svg text{font-family:var(--f-ta)}
+html[lang=ta] .nav nav{gap:16px}
+@media (max-width:480px){.nav{gap:10px}.brand{font-size:.86rem;letter-spacing:.05em;gap:8px}.brand svg{width:26px}.nav nav{gap:8px}.lang{padding:9px 11px;font-size:.8rem}.nav .btn.earth{padding:11px 14px;font-size:.84rem}.nav .btn.earth .arr{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .tape,.hill,.legend{height:auto}.tape .stick,.hill .stick,.legend .stick{position:relative;height:88vh}.legend .beat{position:relative;opacity:1;transform:none;margin-bottom:18px}.legend .beats{min-height:0}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Theerthamalai Highway Land, top of page">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 31 L15 17 L19 20 L25 9 L37 31 Z" fill="none" stroke="#efe8db" stroke-width="1.6" stroke-linejoin="round"/><line x1="1" y1="35" x2="39" y2="35" stroke="#d0643a" stroke-width="2"/></svg>
+    THEERTHAMALAI
+  </a>
+  <nav aria-label="Sections">
+    <a class="l" href="#frontage" data-i="k0">Frontage</a>
+    <a class="l" href="#hill" data-i="k1">The hill</a>
+    <a class="l" href="#plan" data-i="k2">The land</a>
+    <a class="l" href="#gallery" data-i="k4">Photos</a>
+    <button class="lang" id="langBtn" type="button" aria-label="தமிழில் பார்க்க / View in English" lang="ta">தமிழ்</button>
+    <a class="btn earth" href="#enquire" data-i="k5">Enquire <span class="arr">→</span></a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <img class="poster" src="media/hero_poster.jpg" alt="Wide levelled highway-frontage land with coconut palms at Theerthamalai">
+  <video id="heroVid" src="media/hero.mp4" poster="media/hero_poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+  <div class="hero-in wrap">
+    <p class="eyebrow" data-i="k6">SH-6A Highway · ~65 km from Tiruvannamalai · ~3.5 hrs from Bangalore</p>
+    <h1 id="ht" aria-label="Theerthamalai">Theerthamalai</h1>
+    <p class="tamil" lang="ta" data-i="k7">தீர்த்தமலை · நெடுஞ்சாலை நிலம்</p>
+    <p class="lede" data-i="k8">About 10.30 contiguous acres with ~650 feet of direct frontage on State Highway SH-6A (Harur–Tiruvannamalai Road), facing the sacred Theerthamalai hill.</p>
+    <div class="ctas">
+      <a class="btn" href="#enquire" data-i="k9">Arrange a site visit <span class="arr">→</span></a>
+      <a class="btn ghost" href="#frontage" data-i="k10">Walk the frontage</a>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="run" id="tickRun">
+  <span><b>10.30</b> acres · <b>1,030</b> cents</span><i>◆</i>
+  <span><b>~650 ft</b> of highway frontage</span><i>◆</i>
+  <span>Hill view to the <b>east</b></span><i>◆</i>
+  <span><b>~3.5 hrs</b> from Bangalore · <b>65 km</b> from Tiruvannamalai</span><i>◆</i>
+  <span>State Highway SH-6A (Harur → Tiruvannamalai)</span><i>◆</i>
+  <span>Theerthagirishwarar temple on the hill</span><i>◆</i>
+</div></div>
+
+<section class="facts">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="eyebrow" data-i="k3">The land</p><h2 data-i="k11">Room to build, right on the road, under the hill.</h2></div>
+      <p data-i="k12">A broad, level holding along the highway at Theerthamalai, edged by coconut groves and open fields. Traffic passes its full road edge every day, and the temple hill stands to the east. Offered as a contiguous ~10.30-acre holding for spiritual retreats, eco-resorts, and highway commercial buyers. Price on Request.</p>
+    </div>
+    <div class="facts-grid">
+      <div class="fact"><div class="n" data-i="k13">10.30<small>AC</small></div><div class="k" data-i="k14">Total holding</div><div class="d" data-i="k15">1,030 cents · about 4.17 ha · about 4.49 lakh sq ft</div></div>
+      <div class="fact"><div class="n" data-i="k16">~650<small>FT</small></div><div class="k" data-i="k17">Road frontage</div><div class="d" data-i="k18">About 198 m along the highway, north side</div></div>
+      <div class="fact"><div class="n" data-i="k19">3.5<small>HRS</small></div><div class="k" data-i="k20">From Bangalore</div><div class="d" data-i="k21">~160 km via Hosur–Krishnagiri · ~4.5 hrs from Chennai</div></div>
+      <div class="fact"><div class="n" data-i="k22">E<small>VIEW</small></div><div class="k" data-i="k23">Theerthamalai hill</div><div class="d" data-i="k24">The sun rises behind the temple hill</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tape" id="frontage" aria-label="Walk the frontage">
+  <div class="stick">
+    <img class="poster" src="media/tape/f_001.jpg" alt="Coconut palms lining the land along the highway">
+    <canvas id="tapeCv" aria-hidden="true"></canvas>
+    <div class="tape-head wrap">
+      <p class="eyebrow" data-i="k25">Scroll to walk the road edge</p>
+      <h2 data-i="k26">Six hundred and fifty feet of highway.</h2>
+    </div>
+    <div class="ruler wrap" aria-hidden="true">
+      <div class="count"><span class="ft" id="ftNum">0</span><span class="u"><span data-i="k27">FT · </span><span id="mNum">0</span> <span data-i="k28">M</span></span></div>
+      <div class="track"><div class="fill" id="fill"></div><div class="ticks" id="ticks"></div><div class="car" id="car"></div></div>
+      <p class="tape-note" data-i="k29">Footage filmed along the highway at the site, November 2026. Frontage is the owner's approximate figure.</p>
+    </div>
+  </div>
+</section>
+
+<section class="hill" id="hill" aria-label="The hill to the east">
+  <div class="stick">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="copy wrap">
+      <p class="eyebrow" data-i="k30">Facing east</p>
+      <h2 data-i="k31">Every sunrise comes up behind the hill.</h2>
+      <p data-i="k32">Theerthamalai hill stands to the east of the land, crowned by the Theerthagirishwarar temple. Mornings start in its silhouette; evenings light it up across the fields.</p>
+    </div>
+    <div class="compass"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="none" stroke="#efe8db" stroke-opacity=".5"/><path d="M22 5 L26 22 L22 39 L18 22Z" fill="#efe8db" fill-opacity=".25"/><path d="M39 22 L22 18 L22 26Z" fill="#d0643a"/><text x="33" y="15" fill="#efe8db" font-size="7" font-family="IBM Plex Mono, monospace">E</text></svg><span data-i="k33">HILL · EAST</span></div>
+    <div class="clock" aria-hidden="true"><span data-i="k34">LOCAL TIME</span><b id="clock">06:10</b></div>
+  </div>
+</section>
+
+<section class="legend" id="legend" aria-label="The legend of the sacred waters">
+  <div class="stick">
+    <canvas id="lgCv" aria-hidden="true"></canvas>
+    <svg class="rama" id="rama" viewBox="100 10 540 1020" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
+  <defs>
+    <filter id="rim" x="-15%" y="-15%" width="130%" height="130%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="3" result="d"/>
+      <feFlood flood-color="#f0c96e"/><feComposite in2="d" operator="in" result="edge"/>
+      <feGaussianBlur in="edge" stdDeviation="14" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="glow"/><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="charge"><stop offset="0" stop-color="#ffe3a0" stop-opacity=".95"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="#05070c" d="M-900,1400 L-900,1030 C-400,1018 0,1012 200,1012 C320,1010 470,1004 600,1000 C650,1004 690,1060 720,1140 L760,1400 Z"/>
+  <clipPath id="cArm" clipPathUnits="userSpaceOnUse"><path d="M345,0 L760,0 L760,720 L447,720 L447,640 L402,450 L372,330 L340,280 Z"/></clipPath>
+  <clipPath id="cBody" clipPathUnits="userSpaceOnUse"><path clip-rule="evenodd" d="M-1000,-1000 L2000,-1000 L2000,2000 L-1000,2000 Z M345,0 L760,0 L760,720 L447,720 L447,640 L402,450 L372,330 L340,280 Z"/></clipPath>
+  <g id="ramaFig" filter="url(#rim)"><path fill="#0a0e1a" fill-rule="evenodd" clip-path="url(#cBody)" d="M583.1,34.6L583.9,34.4L584.6,34.4L585.4,34.6L586.1,35.1L586.9,35.9L587.3,36.7L587.4,37.6L587.2,38.5L586.8,39.5L586.4,40.8L586.1,42.2L586.0,44.0L586.0,46.0L585.9,47.6L585.6,48.9L585.2,49.8L584.8,50.2L584.4,52.1L584.1,55.4L584.0,60.0L584.0,66.0L584.1,70.6L584.4,73.9L584.8,75.8L585.2,76.2L585.8,77.4L586.2,79.1L586.8,81.5L587.2,84.5L587.8,86.9L588.2,88.6L588.8,89.8L589.2,90.2L589.8,91.4L590.2,93.1L590.8,95.5L591.2,98.5L591.8,100.9L592.2,102.6L592.8,103.8L593.2,104.2L593.8,105.8L594.2,108.2L594.8,111.8L595.2,116.2L595.8,119.8L596.2,122.2L596.8,123.8L597.2,124.2L597.6,125.0L597.9,126.0L598.0,127.2L598.0,128.8L598.1,130.0L598.4,131.0L598.8,131.8L599.2,132.2L599.6,133.1L599.9,134.4L600.0,136.0L600.0,138.0L600.1,139.6L600.4,140.9L600.8,141.8L601.2,142.2L601.8,143.6L602.2,145.9L602.8,149.0L603.2,153.0L603.8,156.1L604.2,158.4L604.8,159.8L605.2,160.2L605.6,161.1L605.9,162.4L606.0,164.0L606.0,166.0L606.1,167.6L606.4,168.9L606.8,169.8L607.2,170.2L607.6,171.1L607.9,172.4L608.0,174.0L608.0,176.0L608.1,177.6L608.4,178.9L608.8,179.8L609.2,180.2L609.6,181.6L609.9,183.9L610.0,187.0L610.0,191.0L610.1,194.1L610.4,196.4L610.8,197.8L611.2,198.2L611.6,200.4L611.9,204.1L612.0,209.5L612.0,216.5L612.1,221.9L612.4,225.6L612.8,227.8L613.2,228.2L613.6,231.8L613.9,238.2L614.0,247.8L614.0,260.2L613.9,269.8L613.6,276.2L613.2,279.8L612.8,280.2L612.4,282.1L612.1,285.4L612.0,290.0L612.0,296.0L611.9,300.6L611.6,303.9L611.2,305.8L610.8,306.2L610.4,307.4L610.1,309.1L610.0,311.5L610.0,314.5L609.9,316.9L609.6,318.6L609.2,319.8L608.8,320.2L608.4,321.1L608.1,322.4L608.0,324.0L608.0,326.0L607.9,327.6L607.6,328.9L607.2,329.8L606.8,330.2L606.4,331.2L606.1,332.8L606.0,334.8L606.0,337.2L605.9,339.2L605.6,340.8L605.2,341.8L604.8,342.2L604.4,343.0L604.1,344.0L604.0,345.2L604.0,346.8L603.9,348.0L603.6,349.0L603.2,349.8L602.8,350.2L602.4,351.1L602.1,352.4L602.0,354.0L602.0,356.0L601.9,357.6L601.6,358.9L601.2,359.8L600.8,360.2L600.4,361.0L600.1,362.0L600.0,363.2L600.0,364.8L599.9,366.0L599.6,367.0L599.2,367.8L598.8,368.2L598.4,369.0L598.1,370.0L598.0,371.2L598.0,372.8L597.9,374.0L597.6,375.0L597.2,375.8L596.8,376.2L596.4,377.0L596.1,378.0L596.0,379.2L596.0,380.8L595.9,382.0L595.6,383.0L595.2,383.8L594.8,384.2L594.4,385.0L594.1,386.0L594.0,387.2L594.0,388.8L593.9,390.0L593.6,391.0L593.2,391.8L592.8,392.2L592.2,393.5L591.8,395.5L591.2,398.2L590.8,401.8L590.1,404.9L589.4,407.6L588.5,410.0L587.5,412.0L586.8,413.6L586.2,414.9L586.0,415.8L586.0,416.2L586.4,417.0L587.1,418.0L588.2,419.2L589.8,420.8L590.9,423.0L591.6,426.0L592.0,429.8L592.0,434.2L591.8,437.9L591.2,440.6L590.5,442.5L589.5,443.5L588.6,444.6L587.9,445.9L587.2,447.2L586.8,448.8L585.8,450.4L584.4,452.3L582.6,454.4L580.4,456.6L578.1,458.4L575.9,459.6L573.6,460.4L571.4,460.6L569.4,461.3L567.8,462.4L566.5,464.0L565.5,466.0L564.8,467.8L564.2,469.2L564.0,470.5L564.0,471.5L563.8,472.5L563.2,473.5L562.5,474.5L561.5,475.5L560.5,476.8L559.5,478.2L558.5,480.0L557.5,482.0L556.8,483.8L556.2,485.2L556.0,486.5L556.0,487.5L555.6,489.0L554.9,491.0L553.8,493.5L552.2,496.5L550.9,499.0L549.6,501.0L548.5,502.5L547.5,503.5L546.8,504.5L546.2,505.5L546.0,506.5L546.0,507.5L545.8,508.5L545.2,509.5L544.5,510.5L543.5,511.5L542.6,512.6L541.9,513.9L541.2,515.2L540.8,516.8L540.1,518.1L539.4,519.4L538.5,520.5L537.5,521.5L536.2,523.2L534.8,525.8L533.0,529.0L531.0,533.0L528.9,536.8L526.6,540.2L524.2,543.5L521.8,546.5L519.9,548.9L518.6,550.6L518.0,551.8L518.0,552.2L517.8,552.9L517.2,553.6L516.5,554.5L515.5,555.5L514.2,557.1L512.8,559.4L511.0,562.2L509.0,565.8L507.1,568.8L505.4,571.2L503.8,573.2L502.2,574.8L501.1,576.0L500.4,577.0L500.0,577.8L500.0,578.2L498.9,579.9L496.6,582.6L493.2,586.5L488.8,591.5L485.4,595.4L483.1,598.1L482.0,599.8L482.0,600.2L481.2,601.4L479.6,603.3L477.1,605.9L473.9,609.1L471.3,611.6L469.4,613.2L468.2,614.0L467.8,614.0L466.4,615.0L464.1,617.0L461.0,620.0L457.0,624.0L453.9,627.0L451.6,629.0L450.2,630.0L449.8,630.0L448.6,630.8L446.9,632.2L444.5,634.5L441.5,637.5L439.1,639.8L437.4,641.2L436.2,642.0L435.8,642.0L435.2,642.2L434.6,642.6L433.9,643.1L433.1,643.9L432.6,645.3L432.2,647.4L432.0,650.2L432.0,653.8L432.1,656.5L432.4,658.5L432.8,659.8L433.2,660.2L433.6,661.4L433.9,663.1L434.0,665.5L434.0,668.5L434.1,670.9L434.4,672.6L434.8,673.8L435.2,674.2L435.6,675.2L435.9,676.8L436.0,678.8L436.0,681.2L436.1,683.2L436.4,684.8L436.8,685.8L437.2,686.2L437.8,688.5L438.2,692.5L438.8,698.2L439.2,705.8L439.8,711.5L440.2,715.5L440.8,717.8L441.2,718.2L441.6,718.9L441.9,719.6L442.0,720.5L442.0,721.5L442.2,722.8L442.8,724.2L443.5,726.0L444.5,728.0L445.2,730.1L445.8,732.4L446.0,734.8L446.0,737.2L446.1,739.2L446.4,740.8L446.8,741.8L447.2,742.2L447.6,742.9L447.9,743.6L448.0,744.5L448.0,745.5L448.2,746.8L448.8,748.2L449.5,750.0L450.5,752.0L451.2,753.9L451.8,755.6L452.0,757.2L452.0,758.8L452.1,760.0L452.4,761.0L452.8,761.8L453.2,762.2L453.6,762.9L453.9,763.6L454.0,764.5L454.0,765.5L454.2,766.8L454.8,768.2L455.5,770.0L456.5,772.0L457.2,773.9L457.8,775.6L458.0,777.2L458.0,778.8L458.1,780.0L458.4,781.0L458.8,781.8L459.2,782.2L459.6,783.0L459.9,784.0L460.0,785.2L460.0,786.8L460.1,788.0L460.4,789.0L460.8,789.8L461.2,790.2L461.6,791.0L461.9,792.0L462.0,793.2L462.0,794.8L462.1,796.0L462.4,797.0L462.8,797.8L463.2,798.2L463.6,799.1L463.9,800.4L464.0,802.0L464.0,804.0L464.1,805.6L464.4,806.9L464.8,807.8L465.2,808.2L465.6,809.0L465.9,810.0L466.0,811.2L466.0,812.8L466.1,814.0L466.4,815.0L466.8,815.8L467.2,816.2L467.6,817.1L467.9,818.4L468.0,820.0L468.0,822.0L468.1,823.6L468.4,824.9L468.8,825.8L469.2,826.2L469.6,827.0L469.9,828.0L470.0,829.2L470.0,830.8L470.1,832.0L470.4,833.0L470.8,833.8L471.2,834.2L471.6,835.0L471.9,836.0L472.0,837.2L472.0,838.8L472.1,840.0L472.4,841.0L472.8,841.8L473.2,842.2L473.6,843.1L473.9,844.4L474.0,846.0L474.0,848.0L474.1,849.6L474.4,850.9L474.8,851.8L475.2,852.2L475.6,853.0L475.9,854.0L476.0,855.2L476.0,856.8L476.1,858.0L476.4,859.0L476.8,859.8L477.2,860.2L477.6,861.0L477.9,862.0L478.0,863.2L478.0,864.8L478.1,866.0L478.4,867.0L478.8,867.8L479.2,868.2L479.8,869.5L480.2,871.5L480.8,874.2L481.2,877.8L481.8,880.5L482.2,882.5L482.8,883.8L483.2,884.2L483.8,885.4L484.2,887.1L484.8,889.5L485.2,892.5L485.9,895.1L486.6,897.4L487.5,899.2L488.5,900.8L489.4,902.5L490.1,904.5L490.8,906.8L491.2,909.2L491.9,911.6L492.6,913.9L493.5,916.0L494.5,918.0L495.6,919.8L496.7,921.4L497.9,922.9L499.1,924.1L500.7,925.3L502.6,926.4L504.8,927.5L507.2,928.5L509.4,929.5L511.1,930.5L512.5,931.5L513.5,932.5L514.8,933.5L516.2,934.5L518.0,935.5L520.0,936.5L521.9,937.6L523.6,938.9L525.2,940.2L526.8,941.8L528.9,943.4L531.6,945.1L535.0,947.0L539.0,949.0L542.5,950.5L545.5,951.5L548.0,952.0L550.0,952.0L552.2,952.4L554.8,953.1L557.5,954.2L560.5,955.8L562.9,957.1L564.8,958.2L566.1,959.1L566.9,959.9L567.4,960.9L567.8,962.3L568.0,964.0L568.0,966.0L567.7,967.8L567.1,969.4L566.1,970.9L564.9,972.1L562.2,973.1L558.1,973.7L552.5,974.0L545.5,974.0L540.1,973.9L536.4,973.6L534.2,973.2L533.8,972.8L532.4,972.2L530.1,971.8L527.0,971.2L523.0,970.8L519.6,970.1L516.9,969.4L514.8,968.5L513.2,967.5L511.4,966.8L509.1,966.2L506.5,966.0L503.5,966.0L501.1,965.9L499.4,965.6L498.2,965.2L497.8,964.8L497.1,964.5L496.4,964.5L495.5,964.8L494.5,965.2L492.8,965.6L490.2,965.9L487.0,966.0L483.0,966.0L479.9,966.1L477.6,966.4L476.2,966.8L475.8,967.2L474.6,967.6L472.9,967.9L470.5,968.0L467.5,968.0L464.6,967.6L461.7,966.7L458.9,965.4L456.1,963.6L453.9,961.8L452.3,959.9L451.2,958.0L450.8,956.0L450.5,954.4L450.5,953.1L450.8,952.2L451.2,951.8L451.6,950.9L451.9,949.6L452.0,948.0L452.0,946.0L452.1,944.4L452.4,943.1L452.8,942.2L453.2,941.8L453.6,940.5L453.9,938.5L454.0,935.8L454.0,932.2L453.9,929.5L453.6,927.5L453.2,926.2L452.8,925.8L452.4,924.9L452.1,923.6L452.0,922.0L452.0,920.0L451.8,918.0L451.2,916.0L450.5,914.0L449.5,912.0L448.8,910.1L448.2,908.4L448.0,906.8L448.0,905.2L447.4,903.0L446.1,900.0L444.2,896.2L441.8,891.8L439.9,888.1L438.6,885.4L438.0,883.5L438.0,882.5L437.8,881.5L437.2,880.5L436.5,879.5L435.5,878.5L434.5,877.2L433.5,875.8L432.5,874.0L431.5,872.0L430.8,870.2L430.2,868.8L430.0,867.5L430.0,866.5L429.8,865.4L429.2,864.1L428.5,862.8L427.5,861.2L426.8,859.9L426.2,858.6L426.0,857.5L426.0,856.5L425.4,855.0L424.1,853.0L422.2,850.5L419.8,847.5L417.6,844.8L415.9,842.2L414.5,840.0L413.5,838.0L412.6,835.9L411.9,833.6L411.2,831.2L410.8,828.8L410.0,826.1L409.0,823.4L407.8,820.5L406.2,817.5L405.0,814.4L404.0,811.1L403.2,807.8L402.8,804.2L402.2,801.5L401.8,799.5L401.2,798.2L400.8,797.8L400.2,796.1L399.8,793.4L399.2,789.5L398.8,784.5L398.2,780.6L397.8,777.9L397.2,776.2L396.8,775.8L396.4,774.1L396.1,771.4L396.0,767.5L396.0,762.5L395.4,757.5L394.1,752.5L392.2,747.5L389.8,742.5L387.6,738.5L385.9,735.5L384.5,733.5L383.5,732.5L382.2,730.6L380.8,727.9L379.0,724.2L377.0,719.8L375.1,716.3L373.2,713.9L371.4,712.6L369.6,712.4L368.2,712.1L367.1,711.7L366.2,711.2L365.8,710.8L364.8,710.4L363.2,710.1L361.2,710.0L358.8,710.0L356.5,709.8L354.5,709.2L352.8,708.5L351.2,707.5L349.9,706.8L348.6,706.2L347.5,706.0L346.5,706.0L345.2,706.4L343.6,707.3L341.6,708.6L339.4,710.4L337.7,711.9L336.6,713.3L336.0,714.5L336.0,715.5L335.6,716.6L334.9,717.9L333.8,719.2L332.2,720.8L331.1,722.1L330.4,723.4L330.0,724.5L330.0,725.5L329.8,726.8L329.2,728.2L328.5,730.0L327.5,732.0L326.4,733.8L325.3,735.4L324.1,736.9L322.9,738.1L321.8,739.1L320.9,739.7L320.2,740.0L319.8,740.0L319.2,739.8L318.6,739.4L317.9,738.9L317.1,738.1L316.6,737.3L316.2,736.4L316.0,735.5L316.0,734.5L316.1,733.6L316.4,732.9L316.8,732.2L317.2,731.8L317.9,730.4L318.6,728.1L319.5,725.0L320.5,721.0L321.6,717.4L322.9,714.1L324.2,711.2L325.8,708.8L326.9,706.6L327.6,704.9L328.0,703.5L328.0,702.5L327.9,701.7L327.8,701.1L327.6,700.6L327.4,700.4L327.1,700.3L326.7,700.4L326.2,700.8L325.8,701.2L325.2,701.5L324.8,701.5L324.2,701.2L323.8,700.8L322.6,700.2L320.9,699.8L318.5,699.2L315.5,698.8L312.4,697.5L309.1,695.5L305.8,692.8L302.2,689.2L299.5,686.6L297.5,684.9L296.2,684.0L295.8,684.0L295.2,684.2L294.6,684.6L293.9,685.1L293.1,685.9L292.6,686.7L292.2,687.6L292.0,688.5L292.0,689.5L291.9,690.4L291.6,691.1L291.2,691.8L290.8,692.2L290.4,693.1L290.1,694.4L290.0,696.0L290.0,698.0L289.9,699.6L289.6,700.9L289.2,701.8L288.8,702.2L288.4,703.0L288.1,704.0L288.0,705.2L288.0,706.8L287.8,708.4L287.2,710.1L286.5,712.0L285.5,714.0L284.8,716.1L284.2,718.4L284.0,720.8L284.0,723.2L283.9,725.2L283.6,726.8L283.2,727.8L282.8,728.2L282.2,729.5L281.8,731.5L281.2,734.2L280.8,737.8L280.0,741.1L279.0,744.4L277.8,747.5L276.2,750.5L275.1,753.2L274.4,755.8L274.0,758.0L274.0,760.0L273.9,761.6L273.6,762.9L273.2,763.8L272.8,764.2L272.4,764.9L272.1,765.6L272.0,766.5L272.0,767.5L272.1,768.4L272.4,769.1L272.8,769.8L273.2,770.2L273.8,772.1L274.2,775.4L274.8,780.0L275.2,786.0L275.8,790.6L276.2,793.9L276.8,795.8L277.2,796.2L277.6,801.6L277.9,811.9L278.0,827.0L278.0,847.0L278.1,862.1L278.4,872.4L278.8,877.8L279.2,878.2L279.8,880.5L280.2,884.5L280.8,890.2L281.2,897.8L281.8,903.5L282.2,907.5L282.8,909.8L283.2,910.2L283.6,911.0L283.9,912.0L284.0,913.2L284.0,914.8L284.2,916.4L284.8,918.1L285.5,920.0L286.5,922.0L287.2,923.9L287.8,925.6L288.0,927.2L288.0,928.8L288.2,930.2L288.8,931.8L289.5,933.2L290.5,934.8L291.2,936.2L291.8,937.8L292.0,939.2L292.0,940.8L292.1,942.0L292.4,943.0L292.8,943.8L293.2,944.2L293.6,945.9L293.9,948.6L294.0,952.5L294.0,957.5L294.2,961.6L294.8,964.9L295.5,967.2L296.5,968.8L297.2,970.1L297.8,971.4L298.0,972.5L298.0,973.5L298.2,974.6L298.8,975.9L299.5,977.2L300.5,978.8L301.2,980.1L301.8,981.4L302.0,982.5L302.0,983.5L302.4,984.9L303.1,986.6L304.2,988.8L305.8,991.2L307.0,993.9L308.0,996.6L308.8,999.5L309.2,1002.5L309.4,1004.9L309.3,1006.8L308.9,1008.1L308.1,1008.9L307.3,1009.4L306.4,1009.8L305.5,1010.0L304.5,1010.0L303.6,1010.1L302.9,1010.4L302.2,1010.8L301.8,1011.2L300.9,1011.6L299.6,1011.9L298.0,1012.0L296.0,1012.0L294.4,1011.9L293.1,1011.6L292.2,1011.2L291.8,1010.8L291.1,1010.4L290.4,1010.1L289.5,1010.0L288.5,1010.0L287.5,1010.2L286.5,1010.8L285.5,1011.5L284.5,1012.5L283.4,1013.2L282.1,1013.8L280.8,1014.0L279.2,1014.0L278.0,1014.1L277.0,1014.4L276.2,1014.8L275.8,1015.2L274.4,1015.5L272.1,1015.5L269.0,1015.2L265.0,1014.8L261.9,1014.2L259.6,1013.8L258.2,1013.2L257.8,1012.8L257.1,1012.4L256.4,1012.1L255.5,1012.0L254.5,1012.0L253.6,1011.7L252.7,1011.1L251.9,1010.1L251.1,1008.9L250.6,1007.2L250.2,1005.1L250.0,1002.5L250.0,999.5L250.2,996.8L250.8,994.2L251.5,992.0L252.5,990.0L253.5,988.2L254.5,986.8L255.5,985.5L256.5,984.5L257.2,983.5L257.8,982.5L258.0,981.5L258.0,980.5L258.1,979.6L258.4,978.9L258.8,978.2L259.2,977.8L259.6,976.8L259.9,975.2L260.0,973.2L260.0,970.8L259.8,968.5L259.2,966.5L258.5,964.8L257.5,963.2L256.8,961.2L256.2,958.8L256.0,955.8L256.0,952.2L255.9,949.5L255.6,947.5L255.2,946.2L254.8,945.8L254.4,944.8L254.1,943.2L254.0,941.2L254.0,938.8L253.8,936.5L253.2,934.5L252.5,932.8L251.5,931.2L250.6,929.0L249.9,926.0L249.2,922.2L248.8,917.8L248.0,913.8L247.0,910.2L245.8,907.2L244.2,904.8L243.1,902.5L242.4,900.5L242.0,898.8L242.0,897.2L241.9,896.0L241.6,895.0L241.2,894.2L240.8,893.8L240.2,892.6L239.8,890.9L239.2,888.5L238.8,885.5L238.2,883.1L237.8,881.4L237.2,880.2L236.8,879.8L236.4,879.1L236.1,878.4L236.0,877.5L236.0,876.5L235.8,875.2L235.2,873.8L234.5,872.0L233.5,870.0L232.8,868.1L232.2,866.4L232.0,864.8L232.0,863.2L231.9,862.0L231.6,861.0L231.2,860.2L230.8,859.8L230.4,859.1L230.1,858.4L230.0,857.5L230.0,856.5L229.6,855.0L228.9,853.0L227.8,850.5L226.2,847.5L225.1,844.9L224.4,842.6L224.0,840.8L224.0,839.2L223.9,838.0L223.6,837.0L223.2,836.2L222.8,835.8L222.4,835.0L222.1,834.0L222.0,832.8L222.0,831.2L221.9,830.0L221.6,829.0L221.2,828.2L220.8,827.8L220.2,826.1L219.8,823.4L219.2,819.5L218.8,814.5L218.2,810.6L217.8,807.9L217.2,806.2L216.8,805.8L216.4,803.5L216.1,799.5L216.0,793.8L216.0,786.2L216.1,780.5L216.4,776.5L216.8,774.2L217.2,773.8L217.6,771.8L217.9,768.2L218.0,763.2L218.0,756.8L218.1,751.8L218.4,748.2L218.8,746.2L219.2,745.8L219.6,742.9L219.9,737.6L220.0,730.0L220.0,720.0L219.8,712.3L219.4,706.9L218.9,703.9L218.1,703.1L217.1,702.6L215.7,702.2L214.0,702.0L212.0,702.0L210.4,701.9L209.1,701.6L208.2,701.2L207.8,700.8L207.1,700.4L206.4,700.1L205.5,700.0L204.5,700.0L202.8,699.5L200.2,698.5L197.0,697.0L193.0,695.0L189.7,693.2L187.1,691.6L185.1,690.1L183.9,688.9L182.9,687.2L182.3,685.1L182.0,682.5L182.0,679.5L182.8,676.4L184.2,673.1L186.5,669.8L189.5,666.2L191.8,663.0L193.2,660.0L194.0,657.2L194.0,654.8L193.9,652.8L193.6,651.2L193.2,650.2L192.8,649.8L192.4,648.9L192.1,647.6L192.0,646.0L192.0,644.0L191.9,642.4L191.6,641.1L191.2,640.2L190.8,639.8L190.4,638.8L190.1,637.2L190.0,635.2L190.0,632.8L190.5,630.0L191.5,627.0L193.0,623.8L195.0,620.2L196.5,617.4L197.5,615.1L198.0,613.5L198.0,612.5L197.8,611.6L197.4,610.7L196.9,609.9L196.1,609.1L193.8,608.6L189.9,608.2L184.5,608.0L177.5,608.0L172.1,608.1L168.4,608.4L166.2,608.8L165.8,609.2L164.9,609.6L163.6,609.9L162.0,610.0L160.0,610.0L158.3,609.8L156.9,609.4L155.9,608.9L155.1,608.1L155.0,607.0L155.5,605.5L156.6,603.6L158.4,601.4L160.1,599.6L161.7,598.2L163.2,597.2L164.8,596.8L166.2,596.1L167.6,595.2L168.9,594.1L170.1,592.9L171.1,591.8L171.7,590.9L172.0,590.2L172.0,589.8L172.4,589.0L173.1,588.0L174.2,586.8L175.8,585.2L177.0,583.5L178.0,581.5L178.8,579.2L179.2,576.8L179.4,574.7L179.3,573.1L178.9,571.9L178.1,571.1L177.1,570.4L175.7,569.8L174.0,569.2L172.0,568.8L170.4,568.2L169.1,567.8L168.2,567.2L167.8,566.8L167.1,566.5L166.4,566.5L165.5,566.8L164.5,567.2L163.4,567.6L162.3,567.7L161.1,567.6L159.9,567.4L158.9,566.9L158.3,566.3L158.0,565.5L158.0,564.5L158.4,563.0L159.1,561.0L160.2,558.5L161.8,555.5L162.9,552.9L163.6,550.6L164.0,548.8L164.0,547.2L162.8,545.1L160.4,542.2L156.9,538.6L152.1,534.4L148.4,531.2L145.8,529.1L144.2,528.0L143.8,528.0L143.0,527.6L142.0,526.9L140.8,525.8L139.2,524.2L137.6,523.0L135.9,522.0L134.0,521.2L132.0,520.8L129.9,519.8L127.8,518.4L125.6,516.6L123.4,514.4L121.9,512.5L121.1,511.0L121.1,509.9L121.9,509.1L122.7,508.7L123.6,508.6L124.5,508.8L125.5,509.2L126.5,509.6L127.5,509.9L128.5,510.0L129.5,510.0L130.4,509.9L131.1,509.6L131.8,509.2L132.2,508.8L133.2,508.4L134.8,508.1L136.8,508.0L139.2,508.0L142.9,507.1L147.6,505.4L153.5,502.8L160.5,499.2L166.5,496.5L171.5,494.5L175.5,493.2L178.5,492.8L180.9,492.2L182.6,491.8L183.8,491.2L184.2,490.8L185.1,490.4L186.4,490.1L188.0,490.0L190.0,490.0L191.6,489.9L192.9,489.6L193.8,489.2L194.2,488.8L195.4,488.2L197.1,487.8L199.5,487.2L202.5,486.8L204.9,486.2L206.6,485.8L207.8,485.2L208.2,484.8L209.0,484.4L210.0,484.1L211.2,484.0L212.8,484.0L214.1,483.8L215.4,483.2L216.5,482.5L217.5,481.5L218.6,480.6L219.9,479.9L221.2,479.2L222.8,478.8L224.3,478.1L225.9,477.2L227.6,476.1L229.4,474.9L230.7,473.7L231.6,472.6L232.0,471.5L232.0,470.5L232.2,469.2L232.8,467.8L233.5,466.0L234.5,464.0L235.5,462.2L236.5,460.8L237.5,459.5L238.5,458.5L239.4,457.2L240.1,455.8L240.8,454.0L241.2,452.0L242.0,450.0L243.0,448.0L244.2,446.0L245.8,444.0L246.9,442.1L247.6,440.4L248.0,438.8L248.0,437.2L247.8,435.6L247.2,433.9L246.5,432.0L245.5,430.0L244.1,427.8L242.4,425.2L240.2,422.5L237.8,419.5L235.8,416.9L234.2,414.6L233.2,412.8L232.8,411.2L232.2,409.9L231.6,408.8L230.9,407.9L230.1,407.1L229.4,406.8L228.6,406.8L227.9,407.1L227.1,407.9L226.6,408.6L226.2,409.2L226.0,409.8L226.0,410.2L224.8,411.8L222.2,414.2L218.5,417.8L213.5,422.2L209.8,425.8L207.2,428.2L206.0,429.8L206.0,430.2L204.7,432.2L202.1,435.6L198.1,440.4L192.9,446.6L188.2,451.7L184.1,455.6L180.5,458.2L177.5,459.8L175.0,460.9L173.0,461.6L171.5,462.0L170.5,462.0L169.4,462.2L168.1,462.8L166.8,463.5L165.2,464.5L163.5,465.2L161.5,465.8L159.2,466.0L156.8,466.0L154.3,465.6L151.9,464.7L149.6,463.4L147.4,461.6L145.4,459.8L143.8,457.9L142.5,456.0L141.5,454.0L140.8,452.2L140.2,450.8L140.0,449.5L140.0,448.5L139.5,446.8L138.5,444.2L137.0,441.0L135.0,437.0L133.6,433.1L132.9,429.4L132.8,425.8L133.2,422.2L133.8,419.5L134.2,417.5L134.8,416.2L135.2,415.8L135.8,414.6L136.2,412.9L136.8,410.5L137.2,407.5L137.9,404.9L138.6,402.6L139.5,400.8L140.5,399.2L141.4,397.4L142.1,395.1L142.8,392.5L143.2,389.5L143.8,387.1L144.2,385.4L144.8,384.2L145.2,383.8L145.6,383.0L145.9,382.0L146.0,380.8L146.0,379.2L146.1,378.0L146.4,377.0L146.8,376.2L147.2,375.8L147.6,374.8L147.9,373.2L148.0,371.2L148.0,368.8L148.1,366.8L148.4,365.2L148.8,364.2L149.2,363.8L149.6,362.2L149.9,359.8L150.0,356.2L150.0,351.8L150.1,348.2L150.4,345.8L150.8,344.2L151.2,343.8L151.6,342.5L151.9,340.5L152.0,337.8L152.0,334.2L152.1,331.5L152.4,329.5L152.8,328.2L153.2,327.8L153.8,326.6L154.2,324.9L154.8,322.5L155.2,319.5L156.0,316.5L157.0,313.5L158.2,310.5L159.8,307.5L161.8,304.2L164.4,300.6L167.6,296.6L171.4,292.4L175.9,288.3L181.3,284.4L187.5,280.8L194.5,277.2L200.0,274.4L204.0,272.1L206.5,270.5L207.5,269.5L208.8,268.5L210.2,267.5L212.0,266.5L214.0,265.5L216.1,264.1L218.2,262.2L220.4,259.9L222.6,257.1L224.3,254.8L225.4,252.9L226.0,251.5L226.0,250.5L226.1,249.6L226.4,248.9L226.8,248.2L227.2,247.8L227.6,246.6L227.9,244.9L228.0,242.5L228.0,239.5L227.9,237.1L227.6,235.4L227.2,234.2L226.8,233.8L226.4,233.0L226.1,232.0L226.0,230.8L226.0,229.2L225.4,227.9L224.3,226.8L222.6,225.9L220.4,225.1L218.6,224.4L217.4,223.6L216.6,222.9L216.4,222.1L214.7,220.1L211.6,216.7L207.0,212.0L201.0,206.0L196.1,200.8L192.4,196.2L189.8,192.5L188.2,189.5L187.1,187.0L186.4,185.0L186.0,183.5L186.0,182.5L185.8,181.4L185.2,180.1L184.5,178.8L183.5,177.2L182.8,175.4L182.2,173.1L182.0,170.5L182.0,167.5L182.1,165.1L182.4,163.4L182.8,162.2L183.2,161.8L183.0,160.9L182.0,159.6L180.2,158.0L177.8,156.0L175.8,154.0L174.2,152.0L173.2,150.0L172.8,148.0L171.6,145.9L169.9,143.6L167.5,141.2L164.5,138.8L162.2,136.6L160.8,134.9L160.0,133.5L160.0,132.5L159.9,131.6L159.6,130.9L159.2,130.2L158.8,129.8L158.5,129.2L158.5,128.8L158.8,128.2L159.2,127.8L159.6,127.0L159.9,126.0L160.0,124.8L160.0,123.2L160.1,121.9L160.4,120.6L160.8,119.5L161.2,118.5L160.9,117.7L159.8,117.1L157.9,116.6L155.1,116.4L152.9,116.0L151.1,115.5L149.9,114.9L149.1,114.1L149.2,113.1L150.2,111.9L152.1,110.4L154.9,108.6L157.1,107.3L158.7,106.4L159.8,106.0L160.2,106.0L160.9,106.2L161.6,106.8L162.5,107.5L163.5,108.5L164.8,109.0L166.2,109.0L168.0,108.5L170.0,107.5L172.2,106.8L174.8,106.2L177.5,106.0L180.5,106.0L183.0,106.1L185.0,106.4L186.5,106.8L187.5,107.2L188.4,107.9L189.1,108.6L189.8,109.5L190.2,110.5L191.4,111.1L193.1,111.4L195.5,111.2L198.5,110.8L200.9,110.5L202.6,110.5L203.8,110.8L204.2,111.2L205.2,111.6L206.8,111.9L208.8,112.0L211.2,112.0L213.6,112.4L215.9,113.1L218.0,114.2L220.0,115.8L223.5,116.9L228.5,117.6L235.0,118.0L243.0,118.0L249.1,118.1L253.4,118.4L255.8,118.8L256.2,119.2L257.1,119.8L258.4,120.2L260.0,120.8L262.0,121.2L263.7,121.8L265.1,122.4L266.1,123.1L266.9,123.9L267.4,124.6L267.8,125.2L268.0,125.8L268.0,126.2L268.8,127.2L270.2,128.8L272.5,130.8L275.5,133.2L277.8,135.2L279.2,136.8L280.0,137.8L280.0,138.2L280.5,139.2L281.5,140.8L283.0,142.8L285.0,145.2L286.6,147.4L287.9,149.1L288.8,150.5L289.2,151.5L289.6,152.8L289.9,154.2L290.0,156.0L290.0,158.0L290.9,160.4L292.8,163.3L295.6,166.6L299.4,170.4L302.3,173.2L304.4,175.1L305.8,176.0L306.2,176.0L306.9,176.3L307.8,176.9L308.9,177.9L310.1,179.1L311.1,180.4L311.7,181.8L312.0,183.2L312.0,184.8L311.8,186.1L311.2,187.4L310.5,188.5L309.5,189.5L308.8,191.0L308.2,193.0L308.0,195.5L308.0,198.5L308.1,200.9L308.4,202.6L308.8,203.8L309.2,204.2L309.6,205.2L309.9,206.8L310.0,208.8L310.0,211.2L310.1,213.4L310.4,215.1L310.8,216.5L311.2,217.5L311.3,218.6L310.9,219.7L310.1,220.9L308.9,222.1L306.8,223.6L303.9,225.2L300.2,227.0L295.8,229.0L292.2,230.7L289.6,232.1L287.9,233.1L287.1,233.9L286.6,235.3L286.2,237.4L286.0,240.2L286.0,243.8L286.1,246.5L286.4,248.5L286.8,249.8L287.2,250.2L287.6,250.9L287.9,251.6L288.0,252.5L288.0,253.5L288.7,254.7L290.1,256.1L292.1,257.6L294.9,259.4L297.3,260.7L299.4,261.6L301.2,262.0L302.8,262.0L304.0,262.1L305.0,262.4L305.8,262.8L306.2,263.2L307.9,263.6L310.6,263.9L314.5,264.0L319.5,264.0L323.4,264.1L326.1,264.4L327.8,264.8L328.2,265.2L329.2,265.8L330.8,266.2L332.8,266.8L335.2,267.2L337.4,267.9L339.1,268.6L340.5,269.5L341.5,270.5L342.4,271.2L343.1,271.8L343.8,272.0L344.2,272.0L345.8,273.2L348.4,275.6L352.1,279.1L356.9,283.9L360.4,287.6L362.8,290.2L364.0,291.8L364.0,292.2L364.2,292.9L364.8,293.6L365.5,294.5L366.5,295.5L367.8,297.2L369.2,299.8L371.0,303.0L373.0,307.0L374.6,310.6L375.9,313.9L376.8,316.8L377.2,319.2L378.0,321.9L379.0,324.6L380.2,327.5L381.8,330.5L385.3,335.6L390.9,342.7L398.6,351.9L408.4,363.1L416.7,371.8L423.6,377.9L429.0,381.5L433.0,382.5L436.4,383.5L439.1,384.5L441.2,385.5L442.8,386.5L444.2,387.2L445.8,387.8L447.2,388.0L448.8,388.0L450.0,387.9L451.0,387.6L451.8,387.2L452.2,386.8L452.6,386.8L452.9,387.2L453.0,388.2L453.0,389.8L455.9,392.5L461.6,396.5L470.2,401.8L481.8,408.2L490.9,413.1L497.6,416.4L502.0,418.0L504.0,418.0L506.0,418.2L508.0,418.8L510.0,419.5L512.0,420.5L514.1,421.2L516.4,421.8L518.8,422.0L521.2,422.0L523.2,422.1L524.8,422.4L525.8,422.8L526.2,423.2L527.4,423.6L529.1,423.9L531.5,424.0L534.5,424.0L537.6,423.5L540.9,422.5L544.2,421.0L547.8,419.0L551.6,417.5L555.9,416.5L560.5,416.0L565.5,416.0L569.4,415.8L572.3,415.4L574.1,414.9L574.9,414.1L575.4,413.3L575.8,412.4L576.0,411.5L576.0,410.5L576.1,409.6L576.4,408.9L576.8,408.2L577.2,407.8L577.6,407.1L577.9,406.4L578.0,405.5L578.0,404.5L578.2,403.2L578.8,401.8L579.5,400.0L580.5,398.0L581.4,395.6L582.1,392.9L582.8,389.8L583.2,386.2L583.9,383.1L584.6,380.4L585.5,378.0L586.5,376.0L587.2,374.1L587.8,372.4L588.0,370.8L588.0,369.2L588.2,367.6L588.8,365.9L589.5,364.0L590.5,362.0L591.2,360.0L591.8,358.0L592.0,356.0L592.0,354.0L592.1,352.4L592.4,351.1L592.8,350.2L593.2,349.8L593.8,348.4L594.2,346.1L594.8,343.0L595.2,339.0L595.8,335.9L596.2,333.6L596.8,332.2L597.2,331.8L597.6,330.9L597.9,329.6L598.0,328.0L598.0,326.0L598.1,324.4L598.4,323.1L598.8,322.2L599.2,321.8L599.6,320.6L599.9,318.9L600.0,316.5L600.0,313.5L600.1,311.1L600.4,309.4L600.8,308.2L601.2,307.8L601.6,306.2L601.9,303.8L602.0,300.2L602.0,295.8L602.1,292.2L602.4,289.8L602.8,288.2L603.2,287.8L603.6,284.6L603.9,278.9L604.0,270.5L604.0,259.5L604.1,251.1L604.4,245.4L604.8,242.2L605.2,241.8L605.6,240.5L605.9,238.5L606.0,235.8L606.0,232.2L605.9,229.5L605.6,227.5L605.2,226.2L604.8,225.8L604.4,223.9L604.1,220.6L604.0,216.0L604.0,210.0L603.9,205.4L603.6,202.1L603.2,200.2L602.8,199.8L602.4,198.2L602.1,195.8L602.0,192.2L602.0,187.8L601.9,184.2L601.6,181.8L601.2,180.2L600.8,179.8L600.4,178.8L600.1,177.2L600.0,175.2L600.0,172.8L599.9,170.8L599.6,169.2L599.2,168.2L598.8,167.8L598.4,166.9L598.1,165.6L598.0,164.0L598.0,162.0L597.9,160.4L597.6,159.1L597.2,158.2L596.8,157.8L596.4,156.8L596.1,155.2L596.0,153.2L596.0,150.8L595.9,148.8L595.6,147.2L595.2,146.2L594.8,145.8L594.4,144.9L594.1,143.6L594.0,142.0L594.0,140.0L593.9,138.4L593.6,137.1L593.2,136.2L592.8,135.8L592.2,134.1L591.8,131.4L591.2,127.5L590.8,122.5L590.2,118.6L589.8,115.9L589.2,114.2L588.8,113.8L588.4,113.0L588.1,112.0L588.0,110.8L588.0,109.2L587.9,108.0L587.6,107.0L587.2,106.2L586.8,105.8L586.2,104.6L585.8,102.9L585.2,100.5L584.8,97.5L584.2,95.1L583.8,93.4L583.2,92.2L582.8,91.8L582.2,90.2L581.8,87.8L581.2,84.2L580.8,79.8L580.0,76.1L579.0,73.4L577.8,71.5L576.2,70.5L575.2,68.8L574.8,66.2L574.8,63.0L575.2,59.0L575.8,55.9L576.2,53.6L576.8,52.2L577.2,51.8L577.6,50.9L577.9,49.6L578.0,48.0L578.0,46.0L578.2,44.0L578.8,42.0L579.5,40.0L580.5,38.0L581.4,36.4L582.3,35.3ZM371.9,397.1L371.1,397.9L370.7,398.6L370.6,399.2L370.8,399.8L371.2,400.2L371.6,401.5L371.9,403.5L372.0,406.2L372.0,409.8L372.1,412.5L372.4,414.5L372.8,415.8L373.2,416.2L373.6,417.8L373.9,420.2L374.0,423.8L374.0,428.2L374.1,431.8L374.4,434.2L374.8,435.8L375.2,436.2L375.6,436.9L375.9,437.6L376.0,438.5L376.0,439.5L376.4,440.8L377.1,442.2L378.2,444.0L379.8,446.0L380.9,448.0L381.6,450.0L382.0,452.0L382.0,454.0L382.2,455.8L382.8,457.2L383.5,458.5L384.5,459.5L385.4,460.6L386.1,461.9L386.8,463.2L387.2,464.8L387.9,466.1L388.6,467.4L389.5,468.5L390.5,469.5L391.5,470.8L392.5,472.2L393.5,474.0L394.5,476.0L395.1,477.9L395.4,479.6L395.2,481.2L394.8,482.8L395.2,484.8L396.6,487.4L398.9,490.6L402.1,494.4L404.9,496.8L407.1,497.8L408.9,497.4L410.1,495.6L411.1,494.1L411.7,492.7L412.0,491.5L412.0,490.5L412.2,489.4L412.8,488.1L413.5,486.8L414.5,485.2L415.5,483.1L416.5,480.4L417.5,477.0L418.5,473.0L419.5,469.6L420.5,466.9L421.5,464.8L422.5,463.2L423.2,461.9L423.8,460.6L424.0,459.5L424.0,458.5L424.2,457.4L424.8,456.1L425.5,454.8L426.5,453.2L427.2,451.9L427.8,450.6L428.0,449.5L428.0,448.5L428.2,447.2L428.8,445.8L429.5,444.0L430.5,442.0L430.9,440.2L430.8,438.6L430.1,437.1L428.9,435.9L426.4,434.2L422.8,432.1L418.0,429.5L412.0,426.5L407.1,423.9L403.4,421.6L400.8,419.8L399.2,418.2L398.0,417.1L397.0,416.4L396.2,416.0L395.8,416.0L395.0,415.6L394.0,414.9L392.8,413.8L391.2,412.2L390.0,411.1L389.0,410.4L388.2,410.0L387.8,410.0L386.5,409.1L384.5,407.4L381.8,404.8L378.2,401.2L375.4,398.8L373.3,397.4ZM433.9,441.1L433.1,441.9L432.6,442.7L432.2,443.6L432.0,444.5L432.0,445.5L431.5,447.2L430.5,449.8L429.0,453.0L427.0,457.0L425.5,460.2L424.5,462.8L424.0,464.5L424.0,465.5L423.9,466.4L423.6,467.1L423.2,467.8L422.8,468.2L422.2,469.2L421.8,470.8L421.2,472.8L420.8,475.2L420.1,477.5L419.4,479.5L418.5,481.2L417.5,482.8L416.8,484.1L416.2,485.4L416.0,486.5L416.0,487.5L415.5,489.1L414.5,491.4L413.0,494.2L411.0,497.8L409.5,500.9L408.5,503.6L408.0,506.0L408.0,508.0L407.9,509.6L407.6,510.9L407.2,511.8L406.8,512.2L406.8,514.1L407.2,517.4L408.2,522.0L409.8,528.0L411.2,533.0L412.8,537.0L414.2,540.0L415.8,542.0L416.9,543.9L417.6,545.6L418.0,547.2L418.0,548.8L418.1,550.0L418.4,551.0L418.8,551.8L419.2,552.2L419.6,554.4L419.9,558.1L420.0,563.5L420.0,570.5L420.1,575.9L420.4,579.6L420.8,581.8L421.2,582.2L421.6,583.2L421.9,584.8L422.0,586.8L422.0,589.2L422.1,591.2L422.4,592.8L422.8,593.8L423.2,594.2L423.6,596.5L423.9,600.5L424.0,606.2L424.0,613.8L424.1,619.5L424.4,623.5L424.8,625.8L425.2,626.2L425.7,627.1L426.1,628.2L426.4,629.6L426.6,631.4L427.1,632.7L427.7,633.6L428.5,634.0L429.5,634.0L430.8,633.5L432.2,632.5L434.0,631.0L436.0,629.0L437.6,627.5L438.9,626.5L439.8,626.0L440.2,626.0L443.3,623.3L448.9,617.9L457.1,609.9L467.9,599.1L475.9,590.9L481.3,585.3L484.0,582.2L484.0,581.8L484.6,580.8L485.9,579.2L487.8,577.2L490.2,574.8L492.1,572.8L493.4,571.2L494.0,570.2L494.0,569.8L494.4,569.0L495.1,568.0L496.2,566.8L497.8,565.2L498.9,564.0L499.6,563.0L500.0,562.2L500.0,561.8L500.5,560.8L501.5,559.2L503.0,557.2L505.0,554.8L506.6,552.5L507.9,550.5L508.8,548.8L509.2,547.2L510.5,544.9L512.5,541.6L515.2,537.5L518.8,532.5L521.5,528.4L523.5,525.1L524.8,522.8L525.2,521.2L525.9,519.9L526.6,518.6L527.5,517.5L528.5,516.5L530.4,513.5L533.1,508.5L536.8,501.5L541.2,492.5L544.6,485.5L546.9,480.5L548.0,477.5L548.0,476.5L548.4,475.1L549.1,473.4L550.2,471.2L551.8,468.8L552.9,466.8L553.6,465.2L554.0,464.2L554.0,463.8L553.8,463.2L553.4,462.6L552.9,461.9L552.1,461.1L551.2,460.6L550.1,460.2L548.8,460.0L547.2,460.0L545.9,459.8L544.6,459.2L543.5,458.5L542.5,457.5L541.0,456.6L539.0,455.9L536.5,455.2L533.5,454.8L531.1,454.2L529.4,453.8L528.2,453.2L527.8,452.8L525.9,452.4L522.6,452.1L518.0,452.0L512.0,452.0L507.4,451.9L504.1,451.6L502.2,451.2L501.8,450.8L500.1,450.4L497.4,450.1L493.5,450.0L488.5,450.0L484.6,449.9L481.9,449.6L480.2,449.2L479.8,448.8L478.8,448.4L477.2,448.1L475.2,448.0L472.8,448.0L470.8,447.9L469.2,447.6L468.2,447.2L467.8,446.8L466.9,446.4L465.6,446.1L464.0,446.0L462.0,446.0L460.4,445.9L459.1,445.6L458.2,445.2L457.8,444.8L457.0,444.4L456.0,444.1L454.8,444.0L453.2,444.0L452.0,443.9L451.0,443.6L450.2,443.2L449.8,442.8L448.5,442.2L446.5,441.8L443.8,441.2L440.2,440.8L437.4,440.6L435.3,440.7Z"/><g id="armG"><path fill="#0a0e1a" fill-rule="evenodd" clip-path="url(#cArm)" d="M583.1,34.6L583.9,34.4L584.6,34.4L585.4,34.6L586.1,35.1L586.9,35.9L587.3,36.7L587.4,37.6L587.2,38.5L586.8,39.5L586.4,40.8L586.1,42.2L586.0,44.0L586.0,46.0L585.9,47.6L585.6,48.9L585.2,49.8L584.8,50.2L584.4,52.1L584.1,55.4L584.0,60.0L584.0,66.0L584.1,70.6L584.4,73.9L584.8,75.8L585.2,76.2L585.8,77.4L586.2,79.1L586.8,81.5L587.2,84.5L587.8,86.9L588.2,88.6L588.8,89.8L589.2,90.2L589.8,91.4L590.2,93.1L590.8,95.5L591.2,98.5L591.8,100.9L592.2,102.6L592.8,103.8L593.2,104.2L593.8,105.8L594.2,108.2L594.8,111.8L595.2,116.2L595.8,119.8L596.2,122.2L596.8,123.8L597.2,124.2L597.6,125.0L597.9,126.0L598.0,127.2L598.0,128.8L598.1,130.0L598.4,131.0L598.8,131.8L599.2,132.2L599.6,133.1L599.9,134.4L600.0,136.0L600.0,138.0L600.1,139.6L600.4,140.9L600.8,141.8L601.2,142.2L601.8,143.6L602.2,145.9L602.8,149.0L603.2,153.0L603.8,156.1L604.2,158.4L604.8,159.8L605.2,160.2L605.6,161.1L605.9,162.4L606.0,164.0L606.0,166.0L606.1,167.6L606.4,168.9L606.8,169.8L607.2,170.2L607.6,171.1L607.9,172.4L608.0,174.0L608.0,176.0L608.1,177.6L608.4,178.9L608.8,179.8L609.2,180.2L609.6,181.6L609.9,183.9L610.0,187.0L610.0,191.0L610.1,194.1L610.4,196.4L610.8,197.8L611.2,198.2L611.6,200.4L611.9,204.1L612.0,209.5L612.0,216.5L612.1,221.9L612.4,225.6L612.8,227.8L613.2,228.2L613.6,231.8L613.9,238.2L614.0,247.8L614.0,260.2L613.9,269.8L613.6,276.2L613.2,279.8L612.8,280.2L612.4,282.1L612.1,285.4L612.0,290.0L612.0,296.0L611.9,300.6L611.6,303.9L611.2,305.8L610.8,306.2L610.4,307.4L610.1,309.1L610.0,311.5L610.0,314.5L609.9,316.9L609.6,318.6L609.2,319.8L608.8,320.2L608.4,321.1L608.1,322.4L608.0,324.0L608.0,326.0L607.9,327.6L607.6,328.9L607.2,329.8L606.8,330.2L606.4,331.2L606.1,332.8L606.0,334.8L606.0,337.2L605.9,339.2L605.6,340.8L605.2,341.8L604.8,342.2L604.4,343.0L604.1,344.0L604.0,345.2L604.0,346.8L603.9,348.0L603.6,349.0L603.2,349.8L602.8,350.2L602.4,351.1L602.1,352.4L602.0,354.0L602.0,356.0L601.9,357.6L601.6,358.9L601.2,359.8L600.8,360.2L600.4,361.0L600.1,362.0L600.0,363.2L600.0,364.8L599.9,366.0L599.6,367.0L599.2,367.8L598.8,368.2L598.4,369.0L598.1,370.0L598.0,371.2L598.0,372.8L597.9,374.0L597.6,375.0L597.2,375.8L596.8,376.2L596.4,377.0L596.1,378.0L596.0,379.2L596.0,380.8L595.9,382.0L595.6,383.0L595.2,383.8L594.8,384.2L594.4,385.0L594.1,386.0L594.0,387.2L594.0,388.8L593.9,390.0L593.6,391.0L593.2,391.8L592.8,392.2L592.2,393.5L591.8,395.5L591.2,398.2L590.8,401.8L590.1,404.9L589.4,407.6L588.5,410.0L587.5,412.0L586.8,413.6L586.2,414.9L586.0,415.8L586.0,416.2L586.4,417.0L587.1,418.0L588.2,419.2L589.8,420.8L590.9,423.0L591.6,426.0L592.0,429.8L592.0,434.2L591.8,437.9L591.2,440.6L590.5,442.5L589.5,443.5L588.6,444.6L587.9,445.9L587.2,447.2L586.8,448.8L585.8,450.4L584.4,452.3L582.6,454.4L580.4,456.6L578.1,458.4L575.9,459.6L573.6,460.4L571.4,460.6L569.4,461.3L567.8,462.4L566.5,464.0L565.5,466.0L564.8,467.8L564.2,469.2L564.0,470.5L564.0,471.5L563.8,472.5L563.2,473.5L562.5,474.5L561.5,475.5L560.5,476.8L559.5,478.2L558.5,480.0L557.5,482.0L556.8,483.8L556.2,485.2L556.0,486.5L556.0,487.5L555.6,489.0L554.9,491.0L553.8,493.5L552.2,496.5L550.9,499.0L549.6,501.0L548.5,502.5L547.5,503.5L546.8,504.5L546.2,505.5L546.0,506.5L546.0,507.5L545.8,508.5L545.2,509.5L544.5,510.5L543.5,511.5L542.6,512.6L541.9,513.9L541.2,515.2L540.8,516.8L540.1,518.1L539.4,519.4L538.5,520.5L537.5,521.5L536.2,523.2L534.8,525.8L533.0,529.0L531.0,533.0L528.9,536.8L526.6,540.2L524.2,543.5L521.8,546.5L519.9,548.9L518.6,550.6L518.0,551.8L518.0,552.2L517.8,552.9L517.2,553.6L516.5,554.5L515.5,555.5L514.2,557.1L512.8,559.4L511.0,562.2L509.0,565.8L507.1,568.8L505.4,571.2L503.8,573.2L502.2,574.8L501.1,576.0L500.4,577.0L500.0,577.8L500.0,578.2L498.9,579.9L496.6,582.6L493.2,586.5L488.8,591.5L485.4,595.4L483.1,598.1L482.0,599.8L482.0,600.2L481.2,601.4L479.6,603.3L477.1,605.9L473.9,609.1L471.3,611.6L469.4,613.2L468.2,614.0L467.8,614.0L466.4,615.0L464.1,617.0L461.0,620.0L457.0,624.0L453.9,627.0L451.6,629.0L450.2,630.0L449.8,630.0L448.6,630.8L446.9,632.2L444.5,634.5L441.5,637.5L439.1,639.8L437.4,641.2L436.2,642.0L435.8,642.0L435.2,642.2L434.6,642.6L433.9,643.1L433.1,643.9L432.6,645.3L432.2,647.4L432.0,650.2L432.0,653.8L432.1,656.5L432.4,658.5L432.8,659.8L433.2,660.2L433.6,661.4L433.9,663.1L434.0,665.5L434.0,668.5L434.1,670.9L434.4,672.6L434.8,673.8L435.2,674.2L435.6,675.2L435.9,676.8L436.0,678.8L436.0,681.2L436.1,683.2L436.4,684.8L436.8,685.8L437.2,686.2L437.8,688.5L438.2,692.5L438.8,698.2L439.2,705.8L439.8,711.5L440.2,715.5L440.8,717.8L441.2,718.2L441.6,718.9L441.9,719.6L442.0,720.5L442.0,721.5L442.2,722.8L442.8,724.2L443.5,726.0L444.5,728.0L445.2,730.1L445.8,732.4L446.0,734.8L446.0,737.2L446.1,739.2L446.4,740.8L446.8,741.8L447.2,742.2L447.6,742.9L447.9,743.6L448.0,744.5L448.0,745.5L448.2,746.8L448.8,748.2L449.5,750.0L450.5,752.0L451.2,753.9L451.8,755.6L452.0,757.2L452.0,758.8L452.1,760.0L452.4,761.0L452.8,761.8L453.2,762.2L453.6,762.9L453.9,763.6L454.0,764.5L454.0,765.5L454.2,766.8L454.8,768.2L455.5,770.0L456.5,772.0L457.2,773.9L457.8,775.6L458.0,777.2L458.0,778.8L458.1,780.0L458.4,781.0L458.8,781.8L459.2,782.2L459.6,783.0L459.9,784.0L460.0,785.2L460.0,786.8L460.1,788.0L460.4,789.0L460.8,789.8L461.2,790.2L461.6,791.0L461.9,792.0L462.0,793.2L462.0,794.8L462.1,796.0L462.4,797.0L462.8,797.8L463.2,798.2L463.6,799.1L463.9,800.4L464.0,802.0L464.0,804.0L464.1,805.6L464.4,806.9L464.8,807.8L465.2,808.2L465.6,809.0L465.9,810.0L466.0,811.2L466.0,812.8L466.1,814.0L466.4,815.0L466.8,815.8L467.2,816.2L467.6,817.1L467.9,818.4L468.0,820.0L468.0,822.0L468.1,823.6L468.4,824.9L468.8,825.8L469.2,826.2L469.6,827.0L469.9,828.0L470.0,829.2L470.0,830.8L470.1,832.0L470.4,833.0L470.8,833.8L471.2,834.2L471.6,835.0L471.9,836.0L472.0,837.2L472.0,838.8L472.1,840.0L472.4,841.0L472.8,841.8L473.2,842.2L473.6,843.1L473.9,844.4L474.0,846.0L474.0,848.0L474.1,849.6L474.4,850.9L474.8,851.8L475.2,852.2L475.6,853.0L475.9,854.0L476.0,855.2L476.0,856.8L476.1,858.0L476.4,859.0L476.8,859.8L477.2,860.2L477.6,861.0L477.9,862.0L478.0,863.2L478.0,864.8L478.1,866.0L478.4,867.0L478.8,867.8L479.2,868.2L479.8,869.5L480.2,871.5L480.8,874.2L481.2,877.8L481.8,880.5L482.2,882.5L482.8,883.8L483.2,884.2L483.8,885.4L484.2,887.1L484.8,889.5L485.2,892.5L485.9,895.1L486.6,897.4L487.5,899.2L488.5,900.8L489.4,902.5L490.1,904.5L490.8,906.8L491.2,909.2L491.9,911.6L492.6,913.9L493.5,916.0L494.5,918.0L495.6,919.8L496.7,921.4L497.9,922.9L499.1,924.1L500.7,925.3L502.6,926.4L504.8,927.5L507.2,928.5L509.4,929.5L511.1,930.5L512.5,931.5L513.5,932.5L514.8,933.5L516.2,934.5L518.0,935.5L520.0,936.5L521.9,937.6L523.6,938.9L525.2,940.2L526.8,941.8L528.9,943.4L531.6,945.1L535.0,947.0L539.0,949.0L542.5,950.5L545.5,951.5L548.0,952.0L550.0,952.0L552.2,952.4L554.8,953.1L557.5,954.2L560.5,955.8L562.9,957.1L564.8,958.2L566.1,959.1L566.9,959.9L567.4,960.9L567.8,962.3L568.0,964.0L568.0,966.0L567.7,967.8L567.1,969.4L566.1,970.9L564.9,972.1L562.2,973.1L558.1,973.7L552.5,974.0L545.5,974.0L540.1,973.9L536.4,973.6L534.2,973.2L533.8,972.8L532.4,972.2L530.1,971.8L527.0,971.2L523.0,970.8L519.6,970.1L516.9,969.4L514.8,968.5L513.2,967.5L511.4,966.8L509.1,966.2L506.5,966.0L503.5,966.0L501.1,965.9L499.4,965.6L498.2,965.2L497.8,964.8L497.1,964.5L496.4,964.5L495.5,964.8L494.5,965.2L492.8,965.6L490.2,965.9L487.0,966.0L483.0,966.0L479.9,966.1L477.6,966.4L476.2,966.8L475.8,967.2L474.6,967.6L472.9,967.9L470.5,968.0L467.5,968.0L464.6,967.6L461.7,966.7L458.9,965.4L456.1,963.6L453.9,961.8L452.3,959.9L451.2,958.0L450.8,956.0L450.5,954.4L450.5,953.1L450.8,952.2L451.2,951.8L451.6,950.9L451.9,949.6L452.0,948.0L452.0,946.0L452.1,944.4L452.4,943.1L452.8,942.2L453.2,941.8L453.6,940.5L453.9,938.5L454.0,935.8L454.0,932.2L453.9,929.5L453.6,927.5L453.2,926.2L452.8,925.8L452.4,924.9L452.1,923.6L452.0,922.0L452.0,920.0L451.8,918.0L451.2,916.0L450.5,914.0L449.5,912.0L448.8,910.1L448.2,908.4L448.0,906.8L448.0,905.2L447.4,903.0L446.1,900.0L444.2,896.2L441.8,891.8L439.9,888.1L438.6,885.4L438.0,883.5L438.0,882.5L437.8,881.5L437.2,880.5L436.5,879.5L435.5,878.5L434.5,877.2L433.5,875.8L432.5,874.0L431.5,872.0L430.8,870.2L430.2,868.8L430.0,867.5L430.0,866.5L429.8,865.4L429.2,864.1L428.5,862.8L427.5,861.2L426.8,859.9L426.2,858.6L426.0,857.5L426.0,856.5L425.4,855.0L424.1,853.0L422.2,850.5L419.8,847.5L417.6,844.8L415.9,842.2L414.5,840.0L413.5,838.0L412.6,835.9L411.9,833.6L411.2,831.2L410.8,828.8L410.0,826.1L409.0,823.4L407.8,820.5L406.2,817.5L405.0,814.4L404.0,811.1L403.2,807.8L402.8,804.2L402.2,801.5L401.8,799.5L401.2,798.2L400.8,797.8L400.2,796.1L399.8,793.4L399.2,789.5L398.8,784.5L398.2,780.6L397.8,777.9L397.2,776.2L396.8,775.8L396.4,774.1L396.1,771.4L396.0,767.5L396.0,762.5L395.4,757.5L394.1,752.5L392.2,747.5L389.8,742.5L387.6,738.5L385.9,735.5L384.5,733.5L383.5,732.5L382.2,730.6L380.8,727.9L379.0,724.2L377.0,719.8L375.1,716.3L373.2,713.9L371.4,712.6L369.6,712.4L368.2,712.1L367.1,711.7L366.2,711.2L365.8,710.8L364.8,710.4L363.2,710.1L361.2,710.0L358.8,710.0L356.5,709.8L354.5,709.2L352.8,708.5L351.2,707.5L349.9,706.8L348.6,706.2L347.5,706.0L346.5,706.0L345.2,706.4L343.6,707.3L341.6,708.6L339.4,710.4L337.7,711.9L336.6,713.3L336.0,714.5L336.0,715.5L335.6,716.6L334.9,717.9L333.8,719.2L332.2,720.8L331.1,722.1L330.4,723.4L330.0,724.5L330.0,725.5L329.8,726.8L329.2,728.2L328.5,730.0L327.5,732.0L326.4,733.8L325.3,735.4L324.1,736.9L322.9,738.1L321.8,739.1L320.9,739.7L320.2,740.0L319.8,740.0L319.2,739.8L318.6,739.4L317.9,738.9L317.1,738.1L316.6,737.3L316.2,736.4L316.0,735.5L316.0,734.5L316.1,733.6L316.4,732.9L316.8,732.2L317.2,731.8L317.9,730.4L318.6,728.1L319.5,725.0L320.5,721.0L321.6,717.4L322.9,714.1L324.2,711.2L325.8,708.8L326.9,706.6L327.6,704.9L328.0,703.5L328.0,702.5L327.9,701.7L327.8,701.1L327.6,700.6L327.4,700.4L327.1,700.3L326.7,700.4L326.2,700.8L325.8,701.2L325.2,701.5L324.8,701.5L324.2,701.2L323.8,700.8L322.6,700.2L320.9,699.8L318.5,699.2L315.5,698.8L312.4,697.5L309.1,695.5L305.8,692.8L302.2,689.2L299.5,686.6L297.5,684.9L296.2,684.0L295.8,684.0L295.2,684.2L294.6,684.6L293.9,685.1L293.1,685.9L292.6,686.7L292.2,687.6L292.0,688.5L292.0,689.5L291.9,690.4L291.6,691.1L291.2,691.8L290.8,692.2L290.4,693.1L290.1,694.4L290.0,696.0L290.0,698.0L289.9,699.6L289.6,700.9L289.2,701.8L288.8,702.2L288.4,703.0L288.1,704.0L288.0,705.2L288.0,706.8L287.8,708.4L287.2,710.1L286.5,712.0L285.5,714.0L284.8,716.1L284.2,718.4L284.0,720.8L284.0,723.2L283.9,725.2L283.6,726.8L283.2,727.8L282.8,728.2L282.2,729.5L281.8,731.5L281.2,734.2L280.8,737.8L280.0,741.1L279.0,744.4L277.8,747.5L276.2,750.5L275.1,753.2L274.4,755.8L274.0,758.0L274.0,760.0L273.9,761.6L273.6,762.9L273.2,763.8L272.8,764.2L272.4,764.9L272.1,765.6L272.0,766.5L272.0,767.5L272.1,768.4L272.4,769.1L272.8,769.8L273.2,770.2L273.8,772.1L274.2,775.4L274.8,780.0L275.2,786.0L275.8,790.6L276.2,793.9L276.8,795.8L277.2,796.2L277.6,801.6L277.9,811.9L278.0,827.0L278.0,847.0L278.1,862.1L278.4,872.4L278.8,877.8L279.2,878.2L279.8,880.5L280.2,884.5L280.8,890.2L281.2,897.8L281.8,903.5L282.2,907.5L282.8,909.8L283.2,910.2L283.6,911.0L283.9,912.0L284.0,913.2L284.0,914.8L284.2,916.4L284.8,918.1L285.5,920.0L286.5,922.0L287.2,923.9L287.8,925.6L288.0,927.2L288.0,928.8L288.2,930.2L288.8,931.8L289.5,933.2L290.5,934.8L291.2,936.2L291.8,937.8L292.0,939.2L292.0,940.8L292.1,942.0L292.4,943.0L292.8,943.8L293.2,944.2L293.6,945.9L293.9,948.6L294.0,952.5L294.0,957.5L294.2,961.6L294.8,964.9L295.5,967.2L296.5,968.8L297.2,970.1L297.8,971.4L298.0,972.5L298.0,973.5L298.2,974.6L298.8,975.9L299.5,977.2L300.5,978.8L301.2,980.1L301.8,981.4L302.0,982.5L302.0,983.5L302.4,984.9L303.1,986.6L304.2,988.8L305.8,991.2L307.0,993.9L308.0,996.6L308.8,999.5L309.2,1002.5L309.4,1004.9L309.3,1006.8L308.9,1008.1L308.1,1008.9L307.3,1009.4L306.4,1009.8L305.5,1010.0L304.5,1010.0L303.6,1010.1L302.9,1010.4L302.2,1010.8L301.8,1011.2L300.9,1011.6L299.6,1011.9L298.0,1012.0L296.0,1012.0L294.4,1011.9L293.1,1011.6L292.2,1011.2L291.8,1010.8L291.1,1010.4L290.4,1010.1L289.5,1010.0L288.5,1010.0L287.5,1010.2L286.5,1010.8L285.5,1011.5L284.5,1012.5L283.4,1013.2L282.1,1013.8L280.8,1014.0L279.2,1014.0L278.0,1014.1L277.0,1014.4L276.2,1014.8L275.8,1015.2L274.4,1015.5L272.1,1015.5L269.0,1015.2L265.0,1014.8L261.9,1014.2L259.6,1013.8L258.2,1013.2L257.8,1012.8L257.1,1012.4L256.4,1012.1L255.5,1012.0L254.5,1012.0L253.6,1011.7L252.7,1011.1L251.9,1010.1L251.1,1008.9L250.6,1007.2L250.2,1005.1L250.0,1002.5L250.0,999.5L250.2,996.8L250.8,994.2L251.5,992.0L252.5,990.0L253.5,988.2L254.5,986.8L255.5,985.5L256.5,984.5L257.2,983.5L257.8,982.5L258.0,981.5L258.0,980.5L258.1,979.6L258.4,978.9L258.8,978.2L259.2,977.8L259.6,976.8L259.9,975.2L260.0,973.2L260.0,970.8L259.8,968.5L259.2,966.5L258.5,964.8L257.5,963.2L256.8,961.2L256.2,958.8L256.0,955.8L256.0,952.2L255.9,949.5L255.6,947.5L255.2,946.2L254.8,945.8L254.4,944.8L254.1,943.2L254.0,941.2L254.0,938.8L253.8,936.5L253.2,934.5L252.5,932.8L251.5,931.2L250.6,929.0L249.9,926.0L249.2,922.2L248.8,917.8L248.0,913.8L247.0,910.2L245.8,907.2L244.2,904.8L243.1,902.5L242.4,900.5L242.0,898.8L242.0,897.2L241.9,896.0L241.6,895.0L241.2,894.2L240.8,893.8L240.2,892.6L239.8,890.9L239.2,888.5L238.8,885.5L238.2,883.1L237.8,881.4L237.2,880.2L236.8,879.8L236.4,879.1L236.1,878.4L236.0,877.5L236.0,876.5L235.8,875.2L235.2,873.8L234.5,872.0L233.5,870.0L232.8,868.1L232.2,866.4L232.0,864.8L232.0,863.2L231.9,862.0L231.6,861.0L231.2,860.2L230.8,859.8L230.4,859.1L230.1,858.4L230.0,857.5L230.0,856.5L229.6,855.0L228.9,853.0L227.8,850.5L226.2,847.5L225.1,844.9L224.4,842.6L224.0,840.8L224.0,839.2L223.9,838.0L223.6,837.0L223.2,836.2L222.8,835.8L222.4,835.0L222.1,834.0L222.0,832.8L222.0,831.2L221.9,830.0L221.6,829.0L221.2,828.2L220.8,827.8L220.2,826.1L219.8,823.4L219.2,819.5L218.8,814.5L218.2,810.6L217.8,807.9L217.2,806.2L216.8,805.8L216.4,803.5L216.1,799.5L216.0,793.8L216.0,786.2L216.1,780.5L216.4,776.5L216.8,774.2L217.2,773.8L217.6,771.8L217.9,768.2L218.0,763.2L218.0,756.8L218.1,751.8L218.4,748.2L218.8,746.2L219.2,745.8L219.6,742.9L219.9,737.6L220.0,730.0L220.0,720.0L219.8,712.3L219.4,706.9L218.9,703.9L218.1,703.1L217.1,702.6L215.7,702.2L214.0,702.0L212.0,702.0L210.4,701.9L209.1,701.6L208.2,701.2L207.8,700.8L207.1,700.4L206.4,700.1L205.5,700.0L204.5,700.0L202.8,699.5L200.2,698.5L197.0,697.0L193.0,695.0L189.7,693.2L187.1,691.6L185.1,690.1L183.9,688.9L182.9,687.2L182.3,685.1L182.0,682.5L182.0,679.5L182.8,676.4L184.2,673.1L186.5,669.8L189.5,666.2L191.8,663.0L193.2,660.0L194.0,657.2L194.0,654.8L193.9,652.8L193.6,651.2L193.2,650.2L192.8,649.8L192.4,648.9L192.1,647.6L192.0,646.0L192.0,644.0L191.9,642.4L191.6,641.1L191.2,640.2L190.8,639.8L190.4,638.8L190.1,637.2L190.0,635.2L190.0,632.8L190.5,630.0L191.5,627.0L193.0,623.8L195.0,620.2L196.5,617.4L197.5,615.1L198.0,613.5L198.0,612.5L197.8,611.6L197.4,610.7L196.9,609.9L196.1,609.1L193.8,608.6L189.9,608.2L184.5,608.0L177.5,608.0L172.1,608.1L168.4,608.4L166.2,608.8L165.8,609.2L164.9,609.6L163.6,609.9L162.0,610.0L160.0,610.0L158.3,609.8L156.9,609.4L155.9,608.9L155.1,608.1L155.0,607.0L155.5,605.5L156.6,603.6L158.4,601.4L160.1,599.6L161.7,598.2L163.2,597.2L164.8,596.8L166.2,596.1L167.6,595.2L168.9,594.1L170.1,592.9L171.1,591.8L171.7,590.9L172.0,590.2L172.0,589.8L172.4,589.0L173.1,588.0L174.2,586.8L175.8,585.2L177.0,583.5L178.0,581.5L178.8,579.2L179.2,576.8L179.4,574.7L179.3,573.1L178.9,571.9L178.1,571.1L177.1,570.4L175.7,569.8L174.0,569.2L172.0,568.8L170.4,568.2L169.1,567.8L168.2,567.2L167.8,566.8L167.1,566.5L166.4,566.5L165.5,566.8L164.5,567.2L163.4,567.6L162.3,567.7L161.1,567.6L159.9,567.4L158.9,566.9L158.3,566.3L158.0,565.5L158.0,564.5L158.4,563.0L159.1,561.0L160.2,558.5L161.8,555.5L162.9,552.9L163.6,550.6L164.0,548.8L164.0,547.2L162.8,545.1L160.4,542.2L156.9,538.6L152.1,534.4L148.4,531.2L145.8,529.1L144.2,528.0L143.8,528.0L143.0,527.6L142.0,526.9L140.8,525.8L139.2,524.2L137.6,523.0L135.9,522.0L134.0,521.2L132.0,520.8L129.9,519.8L127.8,518.4L125.6,516.6L123.4,514.4L121.9,512.5L121.1,511.0L121.1,509.9L121.9,509.1L122.7,508.7L123.6,508.6L124.5,508.8L125.5,509.2L126.5,509.6L127.5,509.9L128.5,510.0L129.5,510.0L130.4,509.9L131.1,509.6L131.8,509.2L132.2,508.8L133.2,508.4L134.8,508.1L136.8,508.0L139.2,508.0L142.9,507.1L147.6,505.4L153.5,502.8L160.5,499.2L166.5,496.5L171.5,494.5L175.5,493.2L178.5,492.8L180.9,492.2L182.6,491.8L183.8,491.2L184.2,490.8L185.1,490.4L186.4,490.1L188.0,490.0L190.0,490.0L191.6,489.9L192.9,489.6L193.8,489.2L194.2,488.8L195.4,488.2L197.1,487.8L199.5,487.2L202.5,486.8L204.9,486.2L206.6,485.8L207.8,485.2L208.2,484.8L209.0,484.4L210.0,484.1L211.2,484.0L212.8,484.0L214.1,483.8L215.4,483.2L216.5,482.5L217.5,481.5L218.6,480.6L219.9,479.9L221.2,479.2L222.8,478.8L224.3,478.1L225.9,477.2L227.6,476.1L229.4,474.9L230.7,473.7L231.6,472.6L232.0,471.5L232.0,470.5L232.2,469.2L232.8,467.8L233.5,466.0L234.5,464.0L235.5,462.2L236.5,460.8L237.5,459.5L238.5,458.5L239.4,457.2L240.1,455.8L240.8,454.0L241.2,452.0L242.0,450.0L243.0,448.0L244.2,446.0L245.8,444.0L246.9,442.1L247.6,440.4L248.0,438.8L248.0,437.2L247.8,435.6L247.2,433.9L246.5,432.0L245.5,430.0L244.1,427.8L242.4,425.2L240.2,422.5L237.8,419.5L235.8,416.9L234.2,414.6L233.2,412.8L232.8,411.2L232.2,409.9L231.6,408.8L230.9,407.9L230.1,407.1L229.4,406.8L228.6,406.8L227.9,407.1L227.1,407.9L226.6,408.6L226.2,409.2L226.0,409.8L226.0,410.2L224.8,411.8L222.2,414.2L218.5,417.8L213.5,422.2L209.8,425.8L207.2,428.2L206.0,429.8L206.0,430.2L204.7,432.2L202.1,435.6L198.1,440.4L192.9,446.6L188.2,451.7L184.1,455.6L180.5,458.2L177.5,459.8L175.0,460.9L173.0,461.6L171.5,462.0L170.5,462.0L169.4,462.2L168.1,462.8L166.8,463.5L165.2,464.5L163.5,465.2L161.5,465.8L159.2,466.0L156.8,466.0L154.3,465.6L151.9,464.7L149.6,463.4L147.4,461.6L145.4,459.8L143.8,457.9L142.5,456.0L141.5,454.0L140.8,452.2L140.2,450.8L140.0,449.5L140.0,448.5L139.5,446.8L138.5,444.2L137.0,441.0L135.0,437.0L133.6,433.1L132.9,429.4L132.8,425.8L133.2,422.2L133.8,419.5L134.2,417.5L134.8,416.2L135.2,415.8L135.8,414.6L136.2,412.9L136.8,410.5L137.2,407.5L137.9,404.9L138.6,402.6L139.5,400.8L140.5,399.2L141.4,397.4L142.1,395.1L142.8,392.5L143.2,389.5L143.8,387.1L144.2,385.4L144.8,384.2L145.2,383.8L145.6,383.0L145.9,382.0L146.0,380.8L146.0,379.2L146.1,378.0L146.4,377.0L146.8,376.2L147.2,375.8L147.6,374.8L147.9,373.2L148.0,371.2L148.0,368.8L148.1,366.8L148.4,365.2L148.8,364.2L149.2,363.8L149.6,362.2L149.9,359.8L150.0,356.2L150.0,351.8L150.1,348.2L150.4,345.8L150.8,344.2L151.2,343.8L151.6,342.5L151.9,340.5L152.0,337.8L152.0,334.2L152.1,331.5L152.4,329.5L152.8,328.2L153.2,327.8L153.8,326.6L154.2,324.9L154.8,322.5L155.2,319.5L156.0,316.5L157.0,313.5L158.2,310.5L159.8,307.5L161.8,304.2L164.4,300.6L167.6,296.6L171.4,292.4L175.9,288.3L181.3,284.4L187.5,280.8L194.5,277.2L200.0,274.4L204.0,272.1L206.5,270.5L207.5,269.5L208.8,268.5L210.2,267.5L212.0,266.5L214.0,265.5L216.1,264.1L218.2,262.2L220.4,259.9L222.6,257.1L224.3,254.8L225.4,252.9L226.0,251.5L226.0,250.5L226.1,249.6L226.4,248.9L226.8,248.2L227.2,247.8L227.6,246.6L227.9,244.9L228.0,242.5L228.0,239.5L227.9,237.1L227.6,235.4L227.2,234.2L226.8,233.8L226.4,233.0L226.1,232.0L226.0,230.8L226.0,229.2L225.4,227.9L224.3,226.8L222.6,225.9L220.4,225.1L218.6,224.4L217.4,223.6L216.6,222.9L216.4,222.1L214.7,220.1L211.6,216.7L207.0,212.0L201.0,206.0L196.1,200.8L192.4,196.2L189.8,192.5L188.2,189.5L187.1,187.0L186.4,185.0L186.0,183.5L186.0,182.5L185.8,181.4L185.2,180.1L184.5,178.8L183.5,177.2L182.8,175.4L182.2,173.1L182.0,170.5L182.0,167.5L182.1,165.1L182.4,163.4L182.8,162.2L183.2,161.8L183.0,160.9L182.0,159.6L180.2,158.0L177.8,156.0L175.8,154.0L174.2,152.0L173.2,150.0L172.8,148.0L171.6,145.9L169.9,143.6L167.5,141.2L164.5,138.8L162.2,136.6L160.8,134.9L160.0,133.5L160.0,132.5L159.9,131.6L159.6,130.9L159.2,130.2L158.8,129.8L158.5,129.2L158.5,128.8L158.8,128.2L159.2,127.8L159.6,127.0L159.9,126.0L160.0,124.8L160.0,123.2L160.1,121.9L160.4,120.6L160.8,119.5L161.2,118.5L160.9,117.7L159.8,117.1L157.9,116.6L155.1,116.4L152.9,116.0L151.1,115.5L149.9,114.9L149.1,114.1L149.2,113.1L150.2,111.9L152.1,110.4L154.9,108.6L157.1,107.3L158.7,106.4L159.8,106.0L160.2,106.0L160.9,106.2L161.6,106.8L162.5,107.5L163.5,108.5L164.8,109.0L166.2,109.0L168.0,108.5L170.0,107.5L172.2,106.8L174.8,106.2L177.5,106.0L180.5,106.0L183.0,106.1L185.0,106.4L186.5,106.8L187.5,107.2L188.4,107.9L189.1,108.6L189.8,109.5L190.2,110.5L191.4,111.1L193.1,111.4L195.5,111.2L198.5,110.8L200.9,110.5L202.6,110.5L203.8,110.8L204.2,111.2L205.2,111.6L206.8,111.9L208.8,112.0L211.2,112.0L213.6,112.4L215.9,113.1L218.0,114.2L220.0,115.8L223.5,116.9L228.5,117.6L235.0,118.0L243.0,118.0L249.1,118.1L253.4,118.4L255.8,118.8L256.2,119.2L257.1,119.8L258.4,120.2L260.0,120.8L262.0,121.2L263.7,121.8L265.1,122.4L266.1,123.1L266.9,123.9L267.4,124.6L267.8,125.2L268.0,125.8L268.0,126.2L268.8,127.2L270.2,128.8L272.5,130.8L275.5,133.2L277.8,135.2L279.2,136.8L280.0,137.8L280.0,138.2L280.5,139.2L281.5,140.8L283.0,142.8L285.0,145.2L286.6,147.4L287.9,149.1L288.8,150.5L289.2,151.5L289.6,152.8L289.9,154.2L290.0,156.0L290.0,158.0L290.9,160.4L292.8,163.3L295.6,166.6L299.4,170.4L302.3,173.2L304.4,175.1L305.8,176.0L306.2,176.0L306.9,176.3L307.8,176.9L308.9,177.9L310.1,179.1L311.1,180.4L311.7,181.8L312.0,183.2L312.0,184.8L311.8,186.1L311.2,187.4L310.5,188.5L309.5,189.5L308.8,191.0L308.2,193.0L308.0,195.5L308.0,198.5L308.1,200.9L308.4,202.6L308.8,203.8L309.2,204.2L309.6,205.2L309.9,206.8L310.0,208.8L310.0,211.2L310.1,213.4L310.4,215.1L310.8,216.5L311.2,217.5L311.3,218.6L310.9,219.7L310.1,220.9L308.9,222.1L306.8,223.6L303.9,225.2L300.2,227.0L295.8,229.0L292.2,230.7L289.6,232.1L287.9,233.1L287.1,233.9L286.6,235.3L286.2,237.4L286.0,240.2L286.0,243.8L286.1,246.5L286.4,248.5L286.8,249.8L287.2,250.2L287.6,250.9L287.9,251.6L288.0,252.5L288.0,253.5L288.7,254.7L290.1,256.1L292.1,257.6L294.9,259.4L297.3,260.7L299.4,261.6L301.2,262.0L302.8,262.0L304.0,262.1L305.0,262.4L305.8,262.8L306.2,263.2L307.9,263.6L310.6,263.9L314.5,264.0L319.5,264.0L323.4,264.1L326.1,264.4L327.8,264.8L328.2,265.2L329.2,265.8L330.8,266.2L332.8,266.8L335.2,267.2L337.4,267.9L339.1,268.6L340.5,269.5L341.5,270.5L342.4,271.2L343.1,271.8L343.8,272.0L344.2,272.0L345.8,273.2L348.4,275.6L352.1,279.1L356.9,283.9L360.4,287.6L362.8,290.2L364.0,291.8L364.0,292.2L364.2,292.9L364.8,293.6L365.5,294.5L366.5,295.5L367.8,297.2L369.2,299.8L371.0,303.0L373.0,307.0L374.6,310.6L375.9,313.9L376.8,316.8L377.2,319.2L378.0,321.9L379.0,324.6L380.2,327.5L381.8,330.5L385.3,335.6L390.9,342.7L398.6,351.9L408.4,363.1L416.7,371.8L423.6,377.9L429.0,381.5L433.0,382.5L436.4,383.5L439.1,384.5L441.2,385.5L442.8,386.5L444.2,387.2L445.8,387.8L447.2,388.0L448.8,388.0L450.0,387.9L451.0,387.6L451.8,387.2L452.2,386.8L452.6,386.8L452.9,387.2L453.0,388.2L453.0,389.8L455.9,392.5L461.6,396.5L470.2,401.8L481.8,408.2L490.9,413.1L497.6,416.4L502.0,418.0L504.0,418.0L506.0,418.2L508.0,418.8L510.0,419.5L512.0,420.5L514.1,421.2L516.4,421.8L518.8,422.0L521.2,422.0L523.2,422.1L524.8,422.4L525.8,422.8L526.2,423.2L527.4,423.6L529.1,423.9L531.5,424.0L534.5,424.0L537.6,423.5L540.9,422.5L544.2,421.0L547.8,419.0L551.6,417.5L555.9,416.5L560.5,416.0L565.5,416.0L569.4,415.8L572.3,415.4L574.1,414.9L574.9,414.1L575.4,413.3L575.8,412.4L576.0,411.5L576.0,410.5L576.1,409.6L576.4,408.9L576.8,408.2L577.2,407.8L577.6,407.1L577.9,406.4L578.0,405.5L578.0,404.5L578.2,403.2L578.8,401.8L579.5,400.0L580.5,398.0L581.4,395.6L582.1,392.9L582.8,389.8L583.2,386.2L583.9,383.1L584.6,380.4L585.5,378.0L586.5,376.0L587.2,374.1L587.8,372.4L588.0,370.8L588.0,369.2L588.2,367.6L588.8,365.9L589.5,364.0L590.5,362.0L591.2,360.0L591.8,358.0L592.0,356.0L592.0,354.0L592.1,352.4L592.4,351.1L592.8,350.2L593.2,349.8L593.8,348.4L594.2,346.1L594.8,343.0L595.2,339.0L595.8,335.9L596.2,333.6L596.8,332.2L597.2,331.8L597.6,330.9L597.9,329.6L598.0,328.0L598.0,326.0L598.1,324.4L598.4,323.1L598.8,322.2L599.2,321.8L599.6,320.6L599.9,318.9L600.0,316.5L600.0,313.5L600.1,311.1L600.4,309.4L600.8,308.2L601.2,307.8L601.6,306.2L601.9,303.8L602.0,300.2L602.0,295.8L602.1,292.2L602.4,289.8L602.8,288.2L603.2,287.8L603.6,284.6L603.9,278.9L604.0,270.5L604.0,259.5L604.1,251.1L604.4,245.4L604.8,242.2L605.2,241.8L605.6,240.5L605.9,238.5L606.0,235.8L606.0,232.2L605.9,229.5L605.6,227.5L605.2,226.2L604.8,225.8L604.4,223.9L604.1,220.6L604.0,216.0L604.0,210.0L603.9,205.4L603.6,202.1L603.2,200.2L602.8,199.8L602.4,198.2L602.1,195.8L602.0,192.2L602.0,187.8L601.9,184.2L601.6,181.8L601.2,180.2L600.8,179.8L600.4,178.8L600.1,177.2L600.0,175.2L600.0,172.8L599.9,170.8L599.6,169.2L599.2,168.2L598.8,167.8L598.4,166.9L598.1,165.6L598.0,164.0L598.0,162.0L597.9,160.4L597.6,159.1L597.2,158.2L596.8,157.8L596.4,156.8L596.1,155.2L596.0,153.2L596.0,150.8L595.9,148.8L595.6,147.2L595.2,146.2L594.8,145.8L594.4,144.9L594.1,143.6L594.0,142.0L594.0,140.0L593.9,138.4L593.6,137.1L593.2,136.2L592.8,135.8L592.2,134.1L591.8,131.4L591.2,127.5L590.8,122.5L590.2,118.6L589.8,115.9L589.2,114.2L588.8,113.8L588.4,113.0L588.1,112.0L588.0,110.8L588.0,109.2L587.9,108.0L587.6,107.0L587.2,106.2L586.8,105.8L586.2,104.6L585.8,102.9L585.2,100.5L584.8,97.5L584.2,95.1L583.8,93.4L583.2,92.2L582.8,91.8L582.2,90.2L581.8,87.8L581.2,84.2L580.8,79.8L580.0,76.1L579.0,73.4L577.8,71.5L576.2,70.5L575.2,68.8L574.8,66.2L574.8,63.0L575.2,59.0L575.8,55.9L576.2,53.6L576.8,52.2L577.2,51.8L577.6,50.9L577.9,49.6L578.0,48.0L578.0,46.0L578.2,44.0L578.8,42.0L579.5,40.0L580.5,38.0L581.4,36.4L582.3,35.3ZM371.9,397.1L371.1,397.9L370.7,398.6L370.6,399.2L370.8,399.8L371.2,400.2L371.6,401.5L371.9,403.5L372.0,406.2L372.0,409.8L372.1,412.5L372.4,414.5L372.8,415.8L373.2,416.2L373.6,417.8L373.9,420.2L374.0,423.8L374.0,428.2L374.1,431.8L374.4,434.2L374.8,435.8L375.2,436.2L375.6,436.9L375.9,437.6L376.0,438.5L376.0,439.5L376.4,440.8L377.1,442.2L378.2,444.0L379.8,446.0L380.9,448.0L381.6,450.0L382.0,452.0L382.0,454.0L382.2,455.8L382.8,457.2L383.5,458.5L384.5,459.5L385.4,460.6L386.1,461.9L386.8,463.2L387.2,464.8L387.9,466.1L388.6,467.4L389.5,468.5L390.5,469.5L391.5,470.8L392.5,472.2L393.5,474.0L394.5,476.0L395.1,477.9L395.4,479.6L395.2,481.2L394.8,482.8L395.2,484.8L396.6,487.4L398.9,490.6L402.1,494.4L404.9,496.8L407.1,497.8L408.9,497.4L410.1,495.6L411.1,494.1L411.7,492.7L412.0,491.5L412.0,490.5L412.2,489.4L412.8,488.1L413.5,486.8L414.5,485.2L415.5,483.1L416.5,480.4L417.5,477.0L418.5,473.0L419.5,469.6L420.5,466.9L421.5,464.8L422.5,463.2L423.2,461.9L423.8,460.6L424.0,459.5L424.0,458.5L424.2,457.4L424.8,456.1L425.5,454.8L426.5,453.2L427.2,451.9L427.8,450.6L428.0,449.5L428.0,448.5L428.2,447.2L428.8,445.8L429.5,444.0L430.5,442.0L430.9,440.2L430.8,438.6L430.1,437.1L428.9,435.9L426.4,434.2L422.8,432.1L418.0,429.5L412.0,426.5L407.1,423.9L403.4,421.6L400.8,419.8L399.2,418.2L398.0,417.1L397.0,416.4L396.2,416.0L395.8,416.0L395.0,415.6L394.0,414.9L392.8,413.8L391.2,412.2L390.0,411.1L389.0,410.4L388.2,410.0L387.8,410.0L386.5,409.1L384.5,407.4L381.8,404.8L378.2,401.2L375.4,398.8L373.3,397.4ZM433.9,441.1L433.1,441.9L432.6,442.7L432.2,443.6L432.0,444.5L432.0,445.5L431.5,447.2L430.5,449.8L429.0,453.0L427.0,457.0L425.5,460.2L424.5,462.8L424.0,464.5L424.0,465.5L423.9,466.4L423.6,467.1L423.2,467.8L422.8,468.2L422.2,469.2L421.8,470.8L421.2,472.8L420.8,475.2L420.1,477.5L419.4,479.5L418.5,481.2L417.5,482.8L416.8,484.1L416.2,485.4L416.0,486.5L416.0,487.5L415.5,489.1L414.5,491.4L413.0,494.2L411.0,497.8L409.5,500.9L408.5,503.6L408.0,506.0L408.0,508.0L407.9,509.6L407.6,510.9L407.2,511.8L406.8,512.2L406.8,514.1L407.2,517.4L408.2,522.0L409.8,528.0L411.2,533.0L412.8,537.0L414.2,540.0L415.8,542.0L416.9,543.9L417.6,545.6L418.0,547.2L418.0,548.8L418.1,550.0L418.4,551.0L418.8,551.8L419.2,552.2L419.6,554.4L419.9,558.1L420.0,563.5L420.0,570.5L420.1,575.9L420.4,579.6L420.8,581.8L421.2,582.2L421.6,583.2L421.9,584.8L422.0,586.8L422.0,589.2L422.1,591.2L422.4,592.8L422.8,593.8L423.2,594.2L423.6,596.5L423.9,600.5L424.0,606.2L424.0,613.8L424.1,619.5L424.4,623.5L424.8,625.8L425.2,626.2L425.7,627.1L426.1,628.2L426.4,629.6L426.6,631.4L427.1,632.7L427.7,633.6L428.5,634.0L429.5,634.0L430.8,633.5L432.2,632.5L434.0,631.0L436.0,629.0L437.6,627.5L438.9,626.5L439.8,626.0L440.2,626.0L443.3,623.3L448.9,617.9L457.1,609.9L467.9,599.1L475.9,590.9L481.3,585.3L484.0,582.2L484.0,581.8L484.6,580.8L485.9,579.2L487.8,577.2L490.2,574.8L492.1,572.8L493.4,571.2L494.0,570.2L494.0,569.8L494.4,569.0L495.1,568.0L496.2,566.8L497.8,565.2L498.9,564.0L499.6,563.0L500.0,562.2L500.0,561.8L500.5,560.8L501.5,559.2L503.0,557.2L505.0,554.8L506.6,552.5L507.9,550.5L508.8,548.8L509.2,547.2L510.5,544.9L512.5,541.6L515.2,537.5L518.8,532.5L521.5,528.4L523.5,525.1L524.8,522.8L525.2,521.2L525.9,519.9L526.6,518.6L527.5,517.5L528.5,516.5L530.4,513.5L533.1,508.5L536.8,501.5L541.2,492.5L544.6,485.5L546.9,480.5L548.0,477.5L548.0,476.5L548.4,475.1L549.1,473.4L550.2,471.2L551.8,468.8L552.9,466.8L553.6,465.2L554.0,464.2L554.0,463.8L553.8,463.2L553.4,462.6L552.9,461.9L552.1,461.1L551.2,460.6L550.1,460.2L548.8,460.0L547.2,460.0L545.9,459.8L544.6,459.2L543.5,458.5L542.5,457.5L541.0,456.6L539.0,455.9L536.5,455.2L533.5,454.8L531.1,454.2L529.4,453.8L528.2,453.2L527.8,452.8L525.9,452.4L522.6,452.1L518.0,452.0L512.0,452.0L507.4,451.9L504.1,451.6L502.2,451.2L501.8,450.8L500.1,450.4L497.4,450.1L493.5,450.0L488.5,450.0L484.6,449.9L481.9,449.6L480.2,449.2L479.8,448.8L478.8,448.4L477.2,448.1L475.2,448.0L472.8,448.0L470.8,447.9L469.2,447.6L468.2,447.2L467.8,446.8L466.9,446.4L465.6,446.1L464.0,446.0L462.0,446.0L460.4,445.9L459.1,445.6L458.2,445.2L457.8,444.8L457.0,444.4L456.0,444.1L454.8,444.0L453.2,444.0L452.0,443.9L451.0,443.6L450.2,443.2L449.8,442.8L448.5,442.2L446.5,441.8L443.8,441.2L440.2,440.8L437.4,440.6L435.3,440.7Z"/></g></g>
+  <polyline id="rString" fill="none" stroke="#fbeed2" stroke-opacity=".85" stroke-width="2.4" points="584,38 508,339 432,640"/>
+  <g id="rArrow"><line id="aShaft" stroke="#f6e6c4" stroke-width="3" stroke-linecap="round"/><path id="aHead" fill="#ffd98a"/><path id="aFl" fill="#e9c46a"/><circle id="rCharge" r="1" fill="url(#charge)"/></g>
+</svg>
+    <div class="copy wrap">
+      <p class="eyebrow" data-i="L0">The legend of the waters</p>
+      <div class="beats">
+        <div class="beat on" id="b1"><h2 data-i="L1">Rama raised his bow.</h2><p data-i="L2">Back from Lanka, Rama came to worship Shiva on this hill. Hanuman had gone to Kasi for Ganga water and had not returned in time.</p></div>
+        <div class="beat" id="b2"><h2 data-i="L3">The arrow struck the rock.</h2><p data-i="L4">So Rama drew his bow and loosed an arrow into the hillside.</p></div>
+        <div class="beat" id="b3"><h2 data-i="L5">And the water came.</h2><p data-i="L6">Water poured from the rock, and Rama completed his puja. The fall is still called Rama Theertham, one of the sacred springs that give Theerthamalai its name.</p></div>
+      </div>
+    </div>
+    <div class="stepper" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+    <p class="cred" data-i="L7">As told in local temple tradition</p>
+  </div>
+</section>
+
+<section class="heritage">
+  <div class="wrap">
+    <p class="eyebrow" data-i="k35">The place</p>
+    <h2 data-i="k36">A hill of sacred waters.</h2>
+    <div class="her">
+      <div><h3 data-i="k37">Theerthagirishwarar</h3><p data-i="k38">The Shiva temple on the hill is one of Dharmapuri district's best-known pilgrimage sites. The district's tourism page records patronage by Chola and Vijayanagara rulers.</p></div>
+      <div><h3 data-i="k39">The theerthams</h3><p data-i="k40">Springs around the hill give the place its name: <span class="ta" lang="ta">தீர்த்தம்</span>, holy water, and <span class="ta" lang="ta">மலை</span>, hill. Local tradition links them to Rama and Hanuman.</p></div>
+      <div><h3 data-i="k41">A steady stream of visitors</h3><p data-i="k42">Pilgrims come through the year and in large numbers for Maha Shivaratri, most of them along this highway.</p></div>
+    </div>
+    <p class="src"><span data-i="k43">Sources: </span><a href="https://dharmapuri.nic.in/tourist-place/theerthamalai/" target="_blank" rel="noopener" data-i="k44">Dharmapuri District, Theerthamalai ↗</a> · <a href="https://dharmapuri.nic.in/ta/tourist-place/%E0%AE%A4%E0%AF%80%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%B2%E0%AF%88-%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D/" target="_blank" rel="noopener" data-i="k45">temple page (Tamil) ↗</a></p>
+  </div>
+</section>
+
+<section class="futures">
+  <div class="wrap">
+    <p class="eyebrow" data-i="k46">What it could be</p>
+    <h2 data-i="k47">Built for the road. Fit for the hill.</h2>
+    <div class="fut">
+      <article class="card">
+        <img src="media/photo_01.jpg" alt="Levelled highway-frontage land with coconut palm skyline" loading="lazy">
+        <div class="in"><p class="eyebrow" data-i="k48">Commercial &amp; hospitality</p><h3 data-i="k49">Catch the highway traffic</h3>
+          <ul data-i="k50"><li>Boutique highway resort</li><li>Pilgrim hospitality &amp; stays</li><li>Pure-veg restaurant &amp; café</li><li>EV &amp; travel plaza</li><li>Institutional campus</li></ul></div>
+      </article>
+      <article class="card">
+        <img src="media/photo_05.jpg" alt="Theerthagirishwarar Hill Temple beneath the granite cliff" loading="lazy">
+        <div class="in"><p class="eyebrow" data-i="k51">Spiritual &amp; wellness</p><h3 data-i="k52">Look out at the temple hill</h3>
+          <ul data-i="k53"><li>Ashram or spiritual centre</li><li>Yoga &amp; Ayurveda retreat</li><li>Meditation sanctuary</li><li>Eco-resort &amp; wellness</li><li>Charitable campus</li></ul></div>
+      </article>
+    </div>
+    <p class="src" data-i="k54">Ideas only. Any use depends on zoning, approvals and site checks.</p>
+  </div>
+</section>
+
+<section class="plan" id="plan">
+  <div class="wrap plan-grid">
+    <div>
+      <p class="eyebrow" data-i="k55">The layout</p>
+      <h2 data-i="k56">Full 10.30 acres. Full 650 ft highway frontage.</h2>
+      <p class="muted" style="margin-top:18px;max-width:46ch" data-i="k57">The full holding is about 10.30 acres with the highway along its north edge. Offered as a contiguous ~10.30-acre holding with ~650 feet of direct SH-6A highway frontage on the north edge and Theerthamalai hill to the east. Price on Request.</p>
+      
+    </div>
+    <div>
+      <svg viewBox="0 0 640 420" role="img" aria-labelledby="planT">
+        <title id="planT">Illustrative layout: SH-6A highway along the north edge, contiguous holding of about 10.30 acres, hill to the east</title>
+        <defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#a9c46a" stroke-opacity=".35" stroke-width="3"/></pattern></defs>
+        <rect x="0" y="34" width="640" height="38" fill="#2a312d"/>
+        <line x1="0" y1="53" x2="640" y2="53" stroke="#efe8db" stroke-dasharray="14 12" stroke-opacity=".6"/>
+        <text x="16" y="24" fill="#aab6b3" font-size="12" letter-spacing="2" data-i="k60">SH-6A · HARUR → TIRUVANNAMALAI HIGHWAY</text>
+        <path id="whole" d="M60 80 L520 80 L540 360 L72 380 Z" fill="url(#hatch)" stroke="#efe8db" stroke-width="1.5"/>
+        <text x="250" y="240" fill="#efe8db" font-size="20" data-i="k61">≈ 10.30 AC</text>
+        
+        <line x1="60" y1="98" x2="520" y2="98" stroke="#d0643a" stroke-width="0" />
+        <g transform="translate(0,6)"><line x1="60" y1="88" x2="520" y2="88" stroke="#efe8db" stroke-opacity=".0"/></g>
+        <text x="200" y="98" fill="#d0643a" font-size="11" letter-spacing="1" data-i="k63">← ≈ 650 FT FRONTAGE →</text>
+        <path d="M560 300 L585 250 L598 262 L612 210 L640 300 Z" fill="#aab6b3" fill-opacity=".45"/>
+        <text x="566" y="322" fill="#aab6b3" font-size="11" data-i="k64">HILL ▸ E</text>
+        <g transform="translate(600,110)"><circle r="18" fill="none" stroke="#efe8db" stroke-opacity=".5"/><path d="M0 -14 L4 0 L0 4 L-4 0Z" fill="#d0643a"/><text x="-4" y="-22" fill="#efe8db" font-size="11" data-i="k65">N</text></g>
+      </svg>
+      <p class="cap" data-i="k66">Diagram for illustration only. Shape, frontage and parcel position will follow the measured plan.</p>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap g-head">
+    <div><p class="eyebrow" data-i="k67">Land &amp; Sacred Surroundings · November 2026</p><h2 data-i="k68">Walk it with your eyes.</h2></div>
+    <div class="g-btns"><button type="button" id="gPrev" aria-label="Previous photo">←</button><button type="button" id="gNext" aria-label="Next photo">→</button></div>
+  </div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Site photos"></div>
+</section>
+
+<dialog id="lb" aria-label="Photo"><img id="lbImg" alt=""><button class="x" id="lbX" type="button" aria-label="Close photo">✕</button></dialog>
+
+<section class="enq" id="enquire">
+  <div class="wrap">
+    <p class="eyebrow" data-i="k69">Enquire</p>
+    <h2 data-i="k70">Come and stand on it.</h2>
+    <div class="enq-grid">
+      <div>
+        <p style="font-size:1.12rem;max-width:52ch;color:#e3dccf" data-i="k71">We welcome serious buyers: developers, hospitality and retail operators, trusts, spiritual organisations and long-term investors. Tell us what you have in mind and we will arrange a visit, share the documents and discuss your vision, documentation, and pricing.</p>
+        <ul>
+          <li data-i="k72">Price on Request · Direct Owner Representative (Outstation &amp; Institutional Buyers)</li>
+          <li data-i="k73">Site visits by appointment</li>
+          <li data-i="k74">Documents shared with serious enquiries</li>
+        </ul>
+      </div>
+      <div class="callcard">
+<div class="lines">
+<a class="line" href="tel:+919443220562"><span class="eyebrow" data-i="k75">Call</span><span class="phone">+91 94432 20562</span></a>
+<a class="line wa" id="waLine" href="https://wa.me/918610402734" target="_blank" rel="noopener"><span class="eyebrow">WhatsApp</span><span class="phone">+91 86104 02734</span></a>
+<a class="line" href="mailto:hsramakrishnan1965@gmail.com?subject=Enquiry%3A%20Theerthamalai%2010.30-Acre%20Highway%20Land"><span class="eyebrow">Email</span><span class="phone" style="font-size:clamp(1.1rem,2.4vw,1.45rem);word-break:break-all">hsramakrishnan1965@gmail.com</span></a>
+</div>
+<div class="row">
+<a class="btn" href="tel:+919443220562" data-i="k76">Call now <span class="arr">→</span></a>
+<a class="btn earth" id="waBtn" href="https://wa.me/918610402734" target="_blank" rel="noopener">WhatsApp <span class="arr">↗</span></a>
+<a class="btn ghost" href="mailto:hsramakrishnan1965@gmail.com?subject=Enquiry%3A%20Theerthamalai%2010.30-Acre%20Highway%20Land">Email ↗</a>
+<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Theerthamalai%2C%20Harur%2C%20Dharmapuri%2C%20Tamil%20Nadu" target="_blank" rel="noopener" data-i="k77">Area map ↗</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><span class="ta" lang="ta">தீர்த்தமலை</span> · <span data-i="k78">Theerthamalai, Harur Taluk, Dharmapuri District, Tamil Nadu 636906</span></p>
+  </div>
+</footer>
+
+<script>const TAPE=["media/tape/f_001.jpg","media/tape/f_002.jpg","media/tape/f_003.jpg","media/tape/f_004.jpg","media/tape/f_005.jpg","media/tape/f_006.jpg","media/tape/f_007.jpg","media/tape/f_008.jpg","media/tape/f_009.jpg","media/tape/f_010.jpg","media/tape/f_011.jpg","media/tape/f_012.jpg","media/tape/f_013.jpg","media/tape/f_014.jpg","media/tape/f_015.jpg","media/tape/f_016.jpg","media/tape/f_017.jpg","media/tape/f_018.jpg","media/tape/f_019.jpg","media/tape/f_020.jpg","media/tape/f_021.jpg","media/tape/f_022.jpg","media/tape/f_023.jpg","media/tape/f_024.jpg","media/tape/f_025.jpg","media/tape/f_026.jpg","media/tape/f_027.jpg","media/tape/f_028.jpg","media/tape/f_029.jpg","media/tape/f_030.jpg","media/tape/f_031.jpg","media/tape/f_032.jpg","media/tape/f_033.jpg","media/tape/f_034.jpg","media/tape/f_035.jpg","media/tape/f_036.jpg","media/tape/f_037.jpg","media/tape/f_038.jpg","media/tape/f_039.jpg","media/tape/f_040.jpg","media/tape/f_041.jpg","media/tape/f_042.jpg","media/tape/f_043.jpg","media/tape/f_044.jpg","media/tape/f_045.jpg","media/tape/f_046.jpg","media/tape/f_047.jpg","media/tape/f_048.jpg","media/tape/f_049.jpg","media/tape/f_050.jpg","media/tape/f_051.jpg","media/tape/f_052.jpg","media/tape/f_053.jpg","media/tape/f_054.jpg","media/tape/f_055.jpg","media/tape/f_056.jpg","media/tape/f_057.jpg","media/tape/f_058.jpg","media/tape/f_059.jpg","media/tape/f_060.jpg"];const PH={"01":"media/photo_01.jpg","02":"media/photo_02.jpg","03":"media/photo_03.jpg","04":"media/photo_04.jpg","05":"media/photo_05.jpg","06":"media/photo_06.jpg","07":"media/photo_07.jpg","08":"media/photo_08.jpg","09":"media/photo_09.jpg","10":"media/photo_10.jpg"};const FIELD="media/temple.mp4";</script>
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s);
+
+/* hero letters */
+const ht=$('#ht');
+function letters(word){ht.textContent='';ht.setAttribute('aria-label',word);
+  const seg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter(undefined,{granularity:'grapheme'}).segment(word)].map(s=>s.segment):[...word];
+  seg.forEach((c,i)=>{const s=document.createElement('span');s.className='ch';s.textContent=c;s.style.animationDelay=(0.06*i+0.1)+'s';s.setAttribute('aria-hidden','true');ht.appendChild(s)})}
+
+/* hero video */
+const hv=$('#heroVid'); if(!reduce){hv.play().catch(()=>{})}else{hv.removeAttribute('autoplay');hv.pause()}
+
+/* ticker duplicate for seamless loop */
+const tr=$('#tickRun'); const TICK={en:tr.innerHTML,ta:`
+  <span><b>10.30</b> ஏக்கர் · <b>1,030</b> சென்ட்</span><i>◆</i>
+  <span><b>~650 அடி</b> நெடுஞ்சாலை முகப்பு</span><i>◆</i>
+  <span><b>கிழக்கே</b> மலைக் காட்சி</span><i>◆</i>
+  <span>பெங்களூருவிலிருந்து <b>3.5 மணி</b> · திருவண்ணாமலை <b>65 கி.மீ</b></span><i>◆</i>
+  <span>மாநில நெடுஞ்சாலை SH-6A (அரூர் → திருவண்ணாமலை)</span><i>◆</i>
+  <span>மலைமேல் தீர்த்தகிரீஸ்வரர் கோவில்</span><i>◆</i>`};
+
+/* nav */
+const nav=$('#nav'); const onNav=()=>nav.classList.toggle('solid',scrollY>40); onNav(); addEventListener('scroll',onNav,{passive:true});
+
+/* ruler ticks */
+const ticks=$('#ticks');
+for(let f=0;f<=650;f+=25){const t=document.createElement('div');t.className='t'+(f%100===0||f===650?' maj':'');if(f%100===0||f===650){const s=document.createElement('span');s.textContent=f;t.appendChild(s)}ticks.appendChild(t)}
+/* last tick at 650: put at end by spacing 26 intervals of 25 = 650 ✓ */
+
+/* scroll-driven sections */
+const tape=$('#frontage'), tcv=$('#tapeCv'), tcx=tcv.getContext('2d'), ft=$('#ftNum'), mm=$('#mNum'), fill=$('#fill'), car=$('#car');
+const hill=$('#hill'), cv=$('#sky'), clock=$('#clock'), ctx=cv.getContext('2d');
+function prog(el){const r=el.getBoundingClientRect();const span=r.height-innerHeight;return Math.min(1,Math.max(0,-r.top/span))}
+function frame(){
+  const p=prog(tape);
+  const f=Math.round(p*650);
+  ft.textContent=f; mm.textContent=Math.round(f*0.3048);
+  fill.style.width=(p*100)+'%'; car.style.left=(p*100)+'%';
+  drawTape(p);
+  drawSky(prog(hill));
+  drawLegend(prog(lg),performance.now());
+  requestAnimationFrame(frame);
+}
+/* frontage frame sequence (stabilised footage, 102 frames) */
+const NF=60, frames=new Array(NF); let shown=-1, tw=0, th=0, tapeStarted=false;
+function tsize(){const d=Math.min(2,devicePixelRatio||1);tw=tcv.clientWidth;th=tcv.clientHeight;tcv.width=tw*d;tcv.height=th*d;tcx.setTransform(d,0,0,d,0,0);shown=-1}
+addEventListener('resize',tsize);tsize();
+function load(i){if(frames[i]!==undefined)return;frames[i]=null;const im=new Image();im.decoding='async';im.src=TAPE[i];im.onload=()=>{frames[i]=im;shown=-1}}
+function startTape(){if(tapeStarted)return;tapeStarted=true;for(let st of [6,3,1])for(let i=0;i<NF;i+=st)load(i)}
+new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting))startTape()},{rootMargin:'600px 0px'}).observe(tape);
+function nearest(i){for(let d=0;d<NF;d++){if(frames[i-d])return frames[i-d];if(frames[i+d])return frames[i+d]}return null}
+function drawTape(p){const i=Math.min(NF-1,Math.round(p*(NF-1)));if(i===shown)return;const im=frames[i]||nearest(i);if(!im||!tw)return;
+  tcx.clearRect(0,0,tw,th);
+  const rf=tw>th?Math.min(tw/im.naturalWidth,th/im.naturalHeight):Math.max(tw/im.naturalWidth,th/im.naturalHeight);
+  const fw=im.naturalWidth*rf, fh=im.naturalHeight*rf;
+  tcx.drawImage(im,(tw-fw)/2,(th-fh)/2,fw,fh);
+  if(frames[i])shown=i}
+
+/* hill canvas */
+let W=0,H=0,dpr=1;
+function size(){dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+addEventListener('resize',size); size();
+const hillPts=[[-.5,.86],[-.2,.84],[0,.82],[.1,.79],[.2,.74],[.3,.67],[.38,.6],[.45,.52],[.5,.45],[.53,.41],[.55,.42],[.58,.47],[.63,.53],[.7,.59],[.8,.66],[.92,.72],[1.05,.77],[1.3,.81],[1.6,.83]];
+function lerp(a,b,t){return a+(b-a)*t}
+function mix(c1,c2,t){return c1.map((v,i)=>Math.round(lerp(v,c2[i],t)))}
+const skyKeys=[[0,[34,40,64],[219,128,92]],[.25,[118,156,190],[236,206,170]],[.55,[150,182,206],[214,226,226]],[.8,[86,70,108],[230,140,90]],[1,[20,24,36],[60,52,70]]];
+function skyAt(t){for(let i=0;i<skyKeys.length-1;i++){const a=skyKeys[i],b=skyKeys[i+1];if(t<=b[0]){const k=(t-a[0])/(b[0]-a[0]);return[mix(a[1],b[1],k),mix(a[2],b[2],k)]}}return[skyKeys[4][1],skyKeys[4][2]]}
+function drawSky(p){
+  if(!W) return; const hr=hill.getBoundingClientRect(); if(hr.bottom<0||hr.top>innerHeight)return;
+  const t=reduce?.18:p;
+  const [top,low]=skyAt(t);
+  const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,`rgb(${top})`);g.addColorStop(.78,`rgb(${low})`);
+  ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // sun: rises behind the peak (east), arcs overhead, sets toward the viewer's west (left)
+  const peakX=W*.63, peakY=H*.86-(.86-.41)*Math.min(H,Math.max(W,H*1.25)*.62);
+  const ang=Math.PI*t; const sx=lerp(peakX, W*.06, t), sy=peakY+ (H*.06) - Math.sin(ang)*Math.max(H*.32, peakY*.6) + (t<.08? (0.08-t)*H*1.2:0);
+  const sg=ctx.createRadialGradient(sx,sy,0,sx,sy,H*.28);sg.addColorStop(0,'rgba(255,226,170,.9)');sg.addColorStop(.12,'rgba(255,196,120,.55)');sg.addColorStop(1,'rgba(255,180,110,0)');
+  ctx.fillStyle=sg;ctx.beginPath();ctx.arc(sx,sy,H*.28,0,7);ctx.fill();
+  ctx.fillStyle='rgba(255,236,200,.95)';ctx.beginPath();ctx.arc(sx,sy,Math.max(10,H*.028),0,7);ctx.fill();
+  // far hill
+  const hl=Math.max(.15,1-Math.abs(t-.5)*1.4);
+  ctx.fillStyle=`rgba(${mix([40,52,58],[96,112,116],hl)},1)`;
+  const B=Math.max(W,H*1.25), ox=W*.63-.53*B; const Y=y=>H*.86-(.86-y)*Math.min(H,B*.62);
+  ctx.beginPath();ctx.moveTo(-10,H);hillPts.forEach(([x,y])=>ctx.lineTo(ox+x*B,Y(y)));ctx.lineTo(W+10,H);ctx.fill();
+  const pkY=Y(.41);
+  // temple dot on peak
+  ctx.fillStyle='rgba(255,236,200,.85)';ctx.fillRect(peakX-2,peakY-8,4,8);
+  // palm line + fields
+  ctx.fillStyle=`rgb(${mix([14,20,17],[30,44,32],hl)})`;
+  ctx.fillRect(0,H*.84,W,H*.16);
+  const NP=Math.max(14,Math.round(W/28));for(let i=0;i<NP;i++){const x=(i/(NP-1))*W+((i*37)%17)-8, h=Math.min(H,W*.9)*(.08+((i*53)%23)/300), base=H*.85;
+    ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x,base);ctx.quadraticCurveTo(x+4,base-h*.5,x+2,base-h);ctx.stroke();
+    for(let k=0;k<6;k++){const a=-Math.PI/2+(k-2.5)*.55;ctx.beginPath();ctx.moveTo(x+2,base-h);ctx.quadraticCurveTo(x+2+Math.cos(a)*14,base-h+Math.sin(a)*8-4,x+2+Math.cos(a)*24,base-h+Math.sin(a)*14+6);ctx.stroke()}}
+  // clock
+  const mins=6*60+10+Math.round(t*12.5*60); const hh=Math.floor(mins/60)%24, m2=mins%60;
+  clock.textContent=String(hh).padStart(2,'0')+':'+String(m2).padStart(2,'0');
+}
+
+/* ---------- legend: Rama's arrow and the sacred water ---------- */
+const lg=$('#legend'), lcv=$('#lgCv'), lcx=lcv.getContext('2d'), beats=[$('#b1'),$('#b2'),$('#b3')], steps=[...document.querySelectorAll('.legend .stepper i')];
+let LW=0,LH=0;
+function lsize(){const d=Math.min(2,devicePixelRatio||1);LW=lcv.clientWidth;LH=lcv.clientHeight;lcv.width=LW*d;lcv.height=LH*d;lcx.setTransform(d,0,0,d,0,0);buildStreams()}
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), seg=(p,a,b)=>clamp((p-a)/(b-a)), ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2, eOut=t=>1-Math.pow(1-t,3);
+const stars=Array.from({length:140},(_,i)=>[((i*7919)%1000)/1000,((i*104729)%1000)/1000*.62,.4+((i*31)%10)/14,(i*13)%7]);
+const AIM=12*Math.PI/180, AIMUP=34*Math.PI/180, RAISE=24*Math.PI/180; let G={}, streams=[]; const RT1=[584,38], RT2=[432,640], RNK=[508,339];
+function geo(){const B=Math.max(LW,LH*1.15), sc=Math.min(LH*1.02,B*.66), ox=LW*.66-.53*B, base=LH*.9;
+  const pts=hillPts.map(([x,y])=>[ox+x*B, base-(.86-y)/(.86-.41)*sc*.62]);
+  const hy=x=>{for(let i=0;i<pts.length-1;i++){const[a,b]=[pts[i],pts[i+1]];if(x>=a[0]&&x<=b[0])return a[1]+(b[1]-a[1])*(x-a[0])/(b[0]-a[0])}return base};
+  const peak=pts[9]; const ix=peak[0]-B*.045; let iy;
+  const mob=LW<700, VB=[100,10,540,1020];
+  const fh=mob?Math.min(LH*.3,LW*.6):Math.min(LH*.42,LW*.28), s=fh/VB[3], fw=VB[2]*s;
+  const left=mob?Math.max(4,LW*.01):Math.max(16,LW*.04), top=LH*.92-fh;
+  const svgEl=$('#rama'); svgEl.style.left=left+'px'; svgEl.style.top=top+'px'; svgEl.style.width=fw+'px'; svgEl.style.height=fh+'px';
+  const toS=([x,y])=>[left+(x-VB[0])*s, top+(y-VB[1])*s];
+  // impact must sit below the arrow's launch line so gravity can bring it down onto the rock
+  const _dx=246,_dy=120,_c=Math.cos(-RAISE),_s=Math.sin(-RAISE), gS=toS([350+_dx*_c-_dy*_s,300+_dx*_s+_dy*_c]), lineY=gS[1]-(ix-gS[0])*Math.tan(AIMUP);
+  iy=Math.min(base-LH*.14,Math.max(hy(ix)+sc*.06,LH*.5,lineY+LH*.06));
+  return {B,sc,ox,base,pts,hy,peak,ix,iy,st:toS([596,420]),s,left,top,VB,toS}}
+function buildStreams(){if(!LW)return;G=geo();streams=[];
+  for(let s=0;s<5;s++){const pts=[];const off=(s-2)*G.B*.006;const n=40;
+    for(let k=0;k<=n;k++){const t=k/n;const y=G.iy+(G.base-G.iy)*t;const x=G.ix+off*(1+t*3)+Math.sin(t*9+s*1.7)*G.B*.004*(1+t)+(s-2)*t*G.B*.012;pts.push([x,y])}
+    streams.push({pts,w:(s===2?3.2:s%2?2:1.4),sp:40+s*9,ph:s*17})}}
+addEventListener('resize',lsize);lsize();
+const drops=Array.from({length:70},(_,i)=>({a:-Math.PI*(.15+((i*37)%70)/100),v:.35+((i*53)%50)/100,o:((i*71)%100)/100}));
+function bezier(a,c,b,t){const u=1-t;return[u*u*a[0]+2*u*t*c[0]+t*t*b[0],u*u*a[1]+2*u*t*c[1]+t*t*b[1]]}
+function drawLegend(p,now){
+  if(!LW)return; const r=lg.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight)return;
+  if(reduce)p=1;
+  const c=lcx,{pts,hy,peak,ix,iy,base,B}=G,T=now/1000, bh=Math.min(LH*.3,LW*.25);
+  // beats
+  const bi=p<.36?0:p<.56?1:2; beats.forEach((b,i)=>b.classList.toggle('on',reduce||i===bi)); steps.forEach((s,i)=>s.classList.toggle('on',i<=bi));
+  // sky: night -> first light
+  const dawn=seg(p,.5,1);
+  const sk=c.createLinearGradient(0,0,0,LH);
+  sk.addColorStop(0,`rgb(${mix([6,9,20],[24,36,66],dawn)})`);sk.addColorStop(.6,`rgb(${mix([14,20,40],[70,82,120],dawn)})`);sk.addColorStop(1,`rgb(${mix([22,28,48],[150,128,140],dawn)})`);
+  c.fillStyle=sk;c.fillRect(0,0,LW,LH);
+  // stars
+  stars.forEach(([x,y,s,k])=>{const tw=.55+.45*Math.sin(T*1.3+k*2);c.fillStyle=`rgba(230,236,255,${(1-dawn*.85)*tw*.8})`;c.fillRect(x*LW,y*LH,s,s)});
+  // moon glow behind hill
+  const mg=c.createRadialGradient(peak[0],peak[1],0,peak[0],peak[1],LH*.5);mg.addColorStop(0,`rgba(160,190,230,${.18+dawn*.12})`);mg.addColorStop(1,'rgba(160,190,230,0)');c.fillStyle=mg;c.fillRect(0,0,LW,LH);
+  // hill
+  const hg=c.createLinearGradient(0,peak[1],0,base);hg.addColorStop(0,`rgb(${mix([34,40,58],[58,64,84],dawn)})`);hg.addColorStop(1,`rgb(${mix([14,17,26],[26,30,40],dawn)})`);
+  c.fillStyle=hg;c.beginPath();c.moveTo(-10,LH);pts.forEach(([x,y])=>c.lineTo(x,y));c.lineTo(LW+10,LH);c.fill();
+  // rock strata
+  c.save();c.clip();c.strokeStyle='rgba(255,255,255,.035)';c.lineWidth=1;
+  for(let k=0;k<14;k++){const y=peak[1]+k*(base-peak[1])/14;c.beginPath();c.moveTo(0,y+Math.sin(k)*6);for(let x=0;x<=LW;x+=40)c.lineTo(x,y+Math.sin(x*.01+k)*5);c.stroke()}
+  c.restore();
+  // temple on peak
+  c.fillStyle='rgba(255,226,170,.9)';c.fillRect(peak[0]-2,peak[1]-9,4,9);
+  // Rama: nock, draw the string back, release; the arrow then flies a gravity parabola
+  const draw=ease(seg(p,.08,.33)), rel=seg(p,.34,.36), fly=seg(p,.36,.5), hit=seg(p,.5,.6), water=seg(p,.55,.9);
+  const rs=$('#rama'); rs.style.opacity=reduce?1:clamp(seg(p,0,.07)*1.1).toFixed(3);
+  const raise=reduce?1:ease(seg(p,.03,.16)), TH=-RAISE*raise, PV=[350,300];
+  $('#armG').setAttribute('transform',`rotate(${(TH*180/Math.PI).toFixed(2)} ${PV})`);
+  const rot=q=>{const dx=q[0]-PV[0],dy=q[1]-PV[1],c0=Math.cos(TH),s0=Math.sin(TH);return[PV[0]+dx*c0-dy*s0,PV[1]+dx*s0+dy*c0]};
+  const T1=rot(RT1),T2=rot(RT2),GRIP=rot([596,420]), E=[ix,iy], WA=AIM*(1-raise)+AIMUP*raise, dir=[Math.cos(WA),-Math.sin(WA)];
+  // where the arrow line crosses the resting string (tip1 -> tip2)
+  const sx=T2[0]-T1[0], sy=T2[1]-T1[1], den=(-dir[0])*sy-(-dir[1])*sx;
+  const kk=((T1[0]-GRIP[0])*sy-(T1[1]-GRIP[1])*sx)/den, REST=[GRIP[0]-dir[0]*kk,GRIP[1]-dir[1]*kk];
+  const PULL=Math.max(60,265-kk), ALEN=kk+PULL+46;
+  const pull=reduce?PULL:PULL*draw*(1-rel);
+  const nock=[REST[0]-dir[0]*pull,REST[1]-dir[1]*pull];
+  // during release the arrow travels forward with the string, then leaves it
+  const shift=rel>0?PULL*draw*eOut(rel)*.0:0, tail=[nock[0]+dir[0]*shift,nock[1]+dir[1]*shift];
+  const tip=[tail[0]+dir[0]*ALEN,tail[1]+dir[1]*ALEN];
+  const showArrow=(p>=.07&&p<.36)||reduce;
+  $('#rArrow').style.display=showArrow?'':'none';
+  const sh=$('#aShaft');sh.setAttribute('x1',tail[0]);sh.setAttribute('y1',tail[1]);sh.setAttribute('x2',tip[0]);sh.setAttribute('y2',tip[1]);
+  const nx=-dir[1],ny=dir[0];
+  $('#aHead').setAttribute('d',`M${tip[0]+dir[0]*22},${tip[1]+dir[1]*22} L${tip[0]+nx*9},${tip[1]+ny*9} L${tip[0]-nx*9},${tip[1]-ny*9}Z`);
+  $('#aFl').setAttribute('d',`M${tail[0]+dir[0]*4},${tail[1]+dir[1]*4} l${-dir[0]*26+nx*10},${-dir[1]*26+ny*10} l${dir[0]*8-nx*10},${dir[1]*8-ny*10}Z M${tail[0]+dir[0]*4},${tail[1]+dir[1]*4} l${-dir[0]*26-nx*10},${-dir[1]*26-ny*10} l${dir[0]*8+nx*10},${dir[1]*8+ny*10}Z`);
+  const ch=$('#rCharge');ch.setAttribute('cx',tip[0]);ch.setAttribute('cy',tip[1]);ch.setAttribute('r',(4+draw*48*(.85+.15*Math.sin(T*6))).toFixed(1));
+  // string: pulled to the nock while drawing; after release it snaps back and vibrates, damped
+  const vib=p>=.34&&!reduce?Math.sin(T*60)*18*Math.exp(-seg(p,.34,.46)*5)*(1-seg(p,.34,.46)):0;
+  const mid=p<.34||reduce?nock:[REST[0]+dir[0]*vib,REST[1]+dir[1]*vib];
+  $('#rString').setAttribute('points',`${T1[0].toFixed(1)},${T1[1].toFixed(1)} ${mid[0].toFixed(1)},${mid[1].toFixed(1)} ${T2[0].toFixed(1)},${T2[1].toFixed(1)}`);
+  // arrow flight: S + V t + g t^2/2, orientation follows the velocity
+  const S=G.toS([REST[0]+dir[0]*ALEN,REST[1]+dir[1]*ALEN]);
+  const vsp=(E[0]-S[0])/dir[0], grav=Math.max(0,2*(E[1]-S[1]-vsp*dir[1]));
+  const at=t=>[S[0]+vsp*dir[0]*t,S[1]+vsp*dir[1]*t+grav*t*t/2], vel=t=>[vsp*dir[0],vsp*dir[1]+grav*t];
+  if(fly>0&&fly<1&&!reduce){const P=at(fly),v=vel(fly),AL=ALEN*G.s;
+    for(let i=0;i<26;i++){const q=at(Math.max(0,fly-i*.012));c.fillStyle=`rgba(255,214,130,${(1-i/26)*.5})`;c.beginPath();c.arc(q[0],q[1],Math.max(.6,3*(1-i/26)),0,7);c.fill()}
+    c.save();c.translate(P[0],P[1]);c.rotate(Math.atan2(v[1],v[0]));c.shadowColor='#ffd98a';c.shadowBlur=18;c.strokeStyle='#fff3d6';c.lineWidth=Math.max(2,3*G.s);
+    c.beginPath();c.moveTo(-AL,0);c.lineTo(0,0);c.stroke();c.fillStyle='#ffd98a';c.beginPath();c.moveTo(22*G.s+4,0);c.lineTo(-2,-7*G.s-2);c.lineTo(-2,7*G.s+2);c.fill();c.restore()}
+  const vEnd=vel(1), ct=[ix-vEnd[0],iy-vEnd[1]];
+  // impact flash + cracks
+  if(hit>0){const fl=Math.sin(Math.min(1,hit*1.6)*Math.PI);
+    const g=c.createRadialGradient(ix,iy,0,ix,iy,LH*.35*(.4+hit));g.addColorStop(0,`rgba(255,236,190,${fl*.9})`);g.addColorStop(.3,`rgba(255,200,120,${fl*.35})`);g.addColorStop(1,'rgba(255,200,120,0)');c.fillStyle=g;c.fillRect(0,0,LW,LH);
+    c.strokeStyle=`rgba(255,226,170,${.25+.6*(1-water)})`;c.lineWidth=1.3;
+    for(let i=0;i<7;i++){const a=-Math.PI/2+(i-3)*.5+Math.sin(i*3)*.2,L=B*.03*eOut(clamp(hit*2))*(1+(i%3)*.4);c.beginPath();c.moveTo(ix,iy);let x=ix,y=iy;for(let s=1;s<=4;s++){x+=Math.cos(a+Math.sin(s*i)*.4)*L/4;y+=Math.sin(a+Math.sin(s*i)*.4)*L/4+L*.05;c.lineTo(x,y)}c.stroke()}
+    // embedded arrow shaft
+    c.save();c.translate(ix,iy);c.rotate(Math.atan2(iy-ct[1],ix-ct[0]));c.strokeStyle=`rgba(243,227,192,${1-water*.7})`;c.lineWidth=2.2;c.beginPath();c.moveTo(-bh*.2,0);c.lineTo(0,0);c.stroke();c.restore()}
+  // water
+  if(water>0){
+    // wet sheen on rock
+    const wg=c.createLinearGradient(ix,iy,ix,base);wg.addColorStop(0,`rgba(140,200,230,${.18*water})`);wg.addColorStop(1,`rgba(140,200,230,${.06*water})`);
+    c.fillStyle=wg;c.beginPath();c.moveTo(ix-B*.01,iy);c.lineTo(ix+B*.01,iy);c.lineTo(ix+B*.05,base);c.lineTo(ix-B*.05,base);c.fill();
+    // waterfall body: widening veil from the strike point to the base
+    const reach=clamp(water*1.5), yEnd=iy+(base-iy)*reach, cx=t=>ix+Math.sin(t*3.1)*B*.004, wid=t=>B*(.006+.03*t);
+    const vg=c.createLinearGradient(0,iy,0,base);vg.addColorStop(0,'rgba(235,248,255,.85)');vg.addColorStop(.5,'rgba(190,225,245,.55)');vg.addColorStop(1,'rgba(160,210,240,.45)');
+    c.fillStyle=vg;c.globalAlpha=water;c.beginPath();
+    const NS=30;for(let i=0;i<=NS;i++){const t=i/NS*reach,y=iy+(base-iy)*t;c.lineTo(cx(t)-wid(t)+Math.sin(T*3+t*20)*1.2,y)}
+    for(let i=NS;i>=0;i--){const t=i/NS*reach,y=iy+(base-iy)*t;c.lineTo(cx(t)+wid(t)+Math.sin(T*2.6+t*17)*1.2,y)}
+    c.closePath();c.shadowColor='rgba(170,220,250,.9)';c.shadowBlur=26;c.fill();c.shadowBlur=0;
+    // falling streaks give the water texture and motion
+    c.lineCap='round';
+    for(let i=0;i<90;i++){const lane=((i*0.6180339)%1)*2-1, sp=.45+((i*37)%23)/40, len=.05+((i*53)%17)/170;
+      const t0=((T*sp*.55+i*.137)%1), t1=Math.min(t0+len,1); if(t0>reach)continue;
+      const tt1=Math.min(t1,reach), y0=iy+(base-iy)*t0, y1=iy+(base-iy)*tt1;
+      const x0=cx(t0)+lane*wid(t0)*.95, x1=cx(tt1)+lane*wid(tt1)*.95;
+      c.strokeStyle=`rgba(255,255,255,${(.25+.5*(1-Math.abs(lane)))*water})`;c.lineWidth=.8+((i*7)%3)*.5;
+      c.beginPath();c.moveTo(x0,y0);c.lineTo(x1,y1);c.stroke()}
+    c.globalAlpha=1;
+    // foam churning at the base
+    if(reach>=1){for(let i=0;i<26;i++){const ph=(T*.8+i*.31)%1, a=(i*2.4)%6.28, rx=wid(1)*(.6+ph*1.4);
+      c.fillStyle=`rgba(240,250,255,${(1-ph)*.35*water})`;c.beginPath();c.arc(ix+Math.cos(a)*rx,base-ph*B*.02-Math.abs(Math.sin(a))*4,2+ph*7,0,7);c.fill()}}
+    // spray droplets at the source
+    drops.forEach(d=>{const t=((T*.9*d.v+d.o)%1),r=B*.05*d.v,x=ix+Math.cos(d.a)*r*t*1.2,y=iy+Math.sin(d.a)*r*t+t*t*B*.05;c.fillStyle=`rgba(225,245,255,${(1-t)*.8*water})`;c.beginPath();c.arc(x,y,1.3+d.v,0,7);c.fill()});
+    // pool + ripples
+    const pw=B*.11*eOut(seg(p,.62,.95)), pr=base+LH*.015;
+    if(pw>1){const pg=c.createRadialGradient(ix,pr,0,ix,pr,pw);pg.addColorStop(0,'rgba(170,220,245,.55)');pg.addColorStop(1,'rgba(120,180,220,0)');c.fillStyle=pg;c.beginPath();c.ellipse(ix,pr,pw,pw*.14,0,0,7);c.fill();
+      for(let i=0;i<3;i++){const t=((T*.5+i/3)%1);c.strokeStyle=`rgba(230,248,255,${(1-t)*.5})`;c.lineWidth=1;c.beginPath();c.ellipse(ix,pr,pw*(.2+t*.8),pw*.14*(.2+t*.8),0,0,7);c.stroke()}}
+    // mist
+    const ms=c.createRadialGradient(ix,base,0,ix,base,B*.12);ms.addColorStop(0,`rgba(210,235,250,${.22*water})`);ms.addColorStop(1,'rgba(210,235,250,0)');c.fillStyle=ms;c.fillRect(ix-B*.12,base-B*.12,B*.24,B*.24);
+  }
+  // foreground
+  c.fillStyle='#05070c';c.fillRect(0,LH*.9,LW,LH*.1);
+  c.beginPath();c.moveTo(0,LH*.9);c.quadraticCurveTo(LW*.25,LH*.86,LW*.5,LH*.9);c.lineTo(0,LH*.9);c.fill();
+}
+if(reduce){drawSky(.18);drawLegend(1,0);}else{requestAnimationFrame(frame);}
+
+/* full 10.30-acre holding shown */tTwo.onclick=()=>show(true);show(false);
+
+/* gallery */
+const CAPS={ta:["தென்னந்தோப்புப் பின்னணியுடன் சமதள நெடுஞ்சாலை நிலம்", "SH-6A நெடுஞ்சாலை ஒட்டிய எல்லை குறிக்கப்பட்ட நிலம்", "பசுமை வயல்களும் தென்னந்தோப்பு எல்லைகளும்", "ஆசிரமம் மற்றும் ஓய்வு இல்லத்திற்கு உகந்த அமைதியான நிலம்", "கருங்கல் மலையடிவாரத்தில் தீர்த்தகிரீஸ்வரர் கோவில்", "பசுமை வனப்பாதையில் பழமையான கோவில் படிக்கட்டுகள்", "புனித தீர்த்தமலையின் பிரம்மாண்ட கருங்கல் பாறை முகப்பு", "கல் சிற்பம் வழியே வற்றாமல் பாயும் புனித தீர்த்தம்", "கோவில் பாதையில் பழமையான கருங்கல் சிவன் சந்நிதி", "மலைப்பாறையில் செதுக்கப்பட்ட பழமையான தமிழ் கல்வெட்டுகள்"]};
+const caps=["Wide levelled highway-frontage land with coconut palm skyline", "Demarcated landholding along the SH-6A highway corridor", "Expansive green fields with palm horizon", "Peaceful interior expanse suited for a retreat campus", "Theerthagirishwarar Hill Temple beneath the granite cliff", "Ancient stone steps ascending through forest canopy", "Towering granite rock face of sacred Theerthamalai hill", "Perennial sacred spring flowing from carved stone spout", "Ancient granite Shiva shrine along the temple ascent", "Ancient Tamil inscriptions carved into the hill rock"];
+const strip=$('#strip');
+const vfig=document.createElement('figure');vfig.innerHTML='<video src="'+FIELD+'" muted loop playsinline preload="metadata" aria-label="Pan across Theerthagirishwarar Hill Temple"></video><figcaption>VIDEO · THEERTHAGIRISHWARAR HILL TEMPLE</figcaption>';
+caps.forEach((c,i)=>{const n=String(i+1).padStart(2,'0');const f=document.createElement('figure');f.innerHTML=`<img src="${PH[n]}" data-n="${n}" alt="${c}" loading="lazy"><figcaption>${c.toUpperCase()}</figcaption><button class="open" type="button" aria-label="Open photo: ${c}"></button>`;strip.appendChild(f);if(i===3)strip.appendChild(vfig)});
+const vv=vfig.querySelector('video');
+new IntersectionObserver(es=>es.forEach(e=>{if(reduce)return;e.isIntersecting?vv.play().catch(()=>{}):vv.pause()}),{threshold:.5}).observe(vfig);
+const step=()=>Math.min(strip.clientWidth*.8,580);
+$('#gNext').onclick=()=>strip.scrollBy({left:step(),behavior:'smooth'});
+$('#gPrev').onclick=()=>strip.scrollBy({left:-step(),behavior:'smooth'});
+let drag=null;strip.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;drag={x:e.clientX,s:strip.scrollLeft,moved:false};strip.style.scrollSnapType='none'});
+addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>4)drag.moved=true;strip.scrollLeft=drag.s-dx});
+addEventListener('pointerup',()=>{if(!drag)return;strip.style.scrollSnapType='';setTimeout(()=>drag=null,0)});
+const lb=$('#lb'),lbImg=$('#lbImg');
+strip.addEventListener('click',e=>{const b=e.target.closest('button.open');if(!b||(drag&&drag.moved))return;const img=b.parentElement.querySelector('img');lbImg.src=img.src;lbImg.alt=img.alt;lb.showModal()});
+$('#lbX').onclick=()=>lb.close();lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+
+
+/* ---------- language: English / தமிழ் ---------- */
+const TA={"L0": "தீர்த்தங்களின் தல வரலாறு", "L1": "இராமர் வில்லை ஏந்தினார்.", "L2": "இலங்கையிலிருந்து திரும்பிய இராமர் இம்மலையில் சிவபூஜை செய்ய வந்தார். கங்கை நீர் கொண்டுவரக் காசிக்குச் சென்ற அனுமன் உரிய நேரத்தில் திரும்பவில்லை.", "L3": "அம்பு பாறையைத் துளைத்தது.", "L4": "எனவே இராமர் வில்லை வளைத்து மலைப்பாறையில் அம்பெய்தினார்.", "L5": "நீர் பெருக்கெடுத்தது.", "L6": "பாறையிலிருந்து நீர் பொங்கி வழிந்தது; இராமர் பூஜையை நிறைவு செய்தார். அந்த அருவி இன்றும் இராம தீர்த்தம் என்று அழைக்கப்படுகிறது. தீர்த்தமலை என்ற பெயர் தந்த புனித ஊற்றுகளில் அதுவும் ஒன்று.", "L7": "கோவில் தல மரபின்படி","k0": "சாலை முகப்பு", "k1": "மலை", "k2": "நிலம்", "k3": "நிலம்", "k4": "படங்கள்", "k5": "தொடர்பு <span class=\"arr\">→</span>", "k6": "SH-6A நெடுஞ்சாலை · திருவண்ணாமலை 65 கி.மீ · பெங்களூரு 3.5 மணி", "k7": "Theerthamalai · Highway Land", "k8": "அரூர்–திருவண்ணாமலை நெடுஞ்சாலையில் சுமார் 650 அடி முகப்புடன், சுமார் 10.30 ஏக்கர் நிலம். கிழக்கே புனிதமான தீர்த்தமலை.", "k9": "நிலத்தை நேரில் பார்க்க <span class=\"arr\">→</span>", "k10": "முகப்பைச் சுற்றிப் பாருங்கள்", "k11": "சாலையோரத்தில், மலையடிவாரத்தில், கட்டுவதற்கு விசாலமான இடம்.", "k12": "தீர்த்தமலையில் நெடுஞ்சாலையை ஒட்டிய பரந்த, சமதளமான நிலம்; சுற்றிலும் தென்னந்தோப்புகளும் திறந்த வயல்களும். நிலத்தின் முழு சாலை முகப்பையும் நாள்தோறும் வாகனங்கள் கடந்து செல்கின்றன; கிழக்கே கோவில் மலை. ஆசிரமம், ஓய்வு இல்லம் மற்றும் வணிகத் திட்டங்களுக்கு முழு 10.30 ஏக்கர் நிலமும் வழங்கப்படுகிறது. விலை பேசித் தீர்மானிக்கலாம்.", "k13": "10.30<small>ஏக்கர்</small>", "k14": "மொத்த நிலம்", "k15": "1,030 சென்ட் · சுமார் 4.17 ஹெக்டேர் · சுமார் 4.49 லட்சம் சதுர அடி", "k16": "~650<small>அடி</small>", "k17": "சாலை முகப்பு", "k18": "நெடுஞ்சாலையின் வடபுறம், சுமார் 198 மீட்டர்", "k19": "3.5<small>மணி</small>", "k20": "பெங்களூருவிலிருந்து", "k21": "ஒசூர்–கிருஷ்ணகிரி வழியாக ~160 கி.மீ · சென்னை ~4.5 மணி", "k22": "கிழக்கு<small>காட்சி</small>", "k23": "தீர்த்தமலை", "k24": "கோவில் மலைக்குப் பின்னால் சூரிய உதயம்", "k25": "சாலையோரம் நடக்க கீழே உருட்டுங்கள்", "k26": "அறுநூற்று ஐம்பது அடி நெடுஞ்சாலை முகப்பு.", "k27": "அடி · ", "k28": "மீ", "k29": "நவம்பர் 2026-ல் நிலத்தின் நெடுஞ்சாலை ஓரத்தில் எடுத்த காட்சி. முகப்பு அளவு உரிமையாளரின் தோராயக் கணக்கு.", "k30": "கிழக்கு நோக்கி", "k31": "ஒவ்வொரு விடியலும் மலைக்குப் பின்னால்.", "k32": "நிலத்தின் கிழக்கே தீர்த்தமலை; அதன் உச்சியில் தீர்த்தகிரீஸ்வரர் கோவில். காலைப் பொழுது மலையின் நிழலுருவில் தொடங்குகிறது; மாலையில் வயல்களுக்கு அப்பால் மலை ஒளிர்கிறது.", "k33": "மலை · கிழக்கு", "k34": "உள்ளூர் நேரம்", "k35": "இந்த இடம்", "k36": "புனித தீர்த்தங்களின் மலை.", "k37": "தீர்த்தகிரீஸ்வரர்", "k38": "மலைமேல் உள்ள இந்தச் சிவன் கோவில் தருமபுரி மாவட்டத்தின் புகழ்பெற்ற புனிதத் தலங்களில் ஒன்று. சோழ, விஜயநகர மன்னர்கள் இக்கோவிலைப் போற்றியதாக மாவட்ட சுற்றுலாப் பக்கம் குறிப்பிடுகிறது.", "k39": "தீர்த்தங்கள்", "k40": "மலையைச் சுற்றியுள்ள ஊற்றுகளே இவ்வூருக்குப் பெயர் தந்தன: தீர்த்தம் (புனித நீர்) + மலை. இவற்றை ராமர், அனுமனுடன் தொடர்புபடுத்தும் உள்ளூர் மரபு உண்டு.", "k41": "ஓயாத வருகை", "k42": "ஆண்டு முழுவதும் பக்தர்கள் வருகிறார்கள்; மகா சிவராத்திரியன்று பெருந்திரளாக. பெரும்பாலோர் வருவது இந்த நெடுஞ்சாலை வழியாகவே.", "k43": "ஆதாரங்கள்: ", "k44": "தருமபுரி மாவட்டம், தீர்த்தமலை ↗", "k45": "கோவில் பக்கம் (தமிழ்) ↗", "k46": "என்னவாக மாறலாம்", "k47": "சாலைக்கு ஏற்றது. மலைக்கு உகந்தது.", "k48": "வணிகம் &amp; விருந்தோம்பல்", "k49": "நெடுஞ்சாலைப் போக்குவரத்தைப் பயன்படுத்துங்கள்", "k50": "<li>நெடுஞ்சாலை விடுதி &amp; ரிசார்ட்</li><li>பக்தர்களுக்கான தங்குமிடம்</li><li>சைவ உணவகம் &amp; சிற்றுண்டி</li><li>EV &amp; பயணச் சேவை மையம்</li><li>நிறுவன வளாகம்</li>", "k51": "ஆன்மிகம் &amp; நலவாழ்வு", "k52": "கோவில் மலையைப் பார்த்தபடி", "k53": "<li>ஆசிரமம் / ஆன்மிக மையம்</li><li>யோகா &amp; ஆயுர்வேத ஓய்வு இல்லம்</li><li>தியான வளாகம்</li><li>இயற்கை நலவாழ்வு ரிசார்ட்</li><li>அறக்கட்டளை வளாகம்</li>", "k54": "இவை யோசனைகள் மட்டுமே. எந்தப் பயன்பாடும் நில வகைப்பாடு, அனுமதிகள், தள ஆய்வைப் பொறுத்தது.", "k55": "நில அமைப்பு", "k56": "முழு 10.30 ஏக்கர். முழு 650 அடி நெடுஞ்சாலை முகப்பு.", "k57": "வடக்கு எல்லையில் அரூர்–திருவண்ணாமலை நெடுஞ்சாலையில் சுமார் 650 அடி முகப்பும், கிழக்கே தீர்த்தமலை காட்சியும் கொண்ட முழு 10.30 ஏக்கர் நிலம். விலை பேசித் தீர்மானிக்கலாம்.", "k58": "முழு நிலம்", "k59": "சுமார் 2 ஏக்கர்", "k60": "அரூர் → திருவண்ணாமலை நெடுஞ்சாலை", "k61": "≈ 10.30 ஏக்கர்", "k62": "≈ 2 ஏக்கர்", "k63": "← ≈ 650 அடி முகப்பு →", "k64": "மலை ▸ கிழக்கு", "k65": "வ", "k66": "விளக்கத்திற்கான வரைபடம் மட்டுமே. வடிவம், முகப்பு, பகுதியின் இடம் ஆகியவை அளவை வரைபடத்தின்படி அமையும்.", "k67": "நிலமும் புனிதச் சூழலும் · நவம்பர் 2026", "k68": "கண்களால் நடந்து பாருங்கள்.", "k69": "தொடர்புக்கு", "k70": "நேரில் வந்து பாருங்கள்.", "k71": "தீவிர ஆர்வமுள்ள வாங்குவோரை வரவேற்கிறோம்: மனை மேம்பாட்டாளர்கள், விடுதி மற்றும் வணிக நிறுவனங்கள், அறக்கட்டளைகள், ஆன்மிக அமைப்புகள், நீண்டகால முதலீட்டாளர்கள். உங்கள் திட்டத்தைச் சொல்லுங்கள்; நிலத்தைப் பார்வையிட ஏற்பாடு செய்து, ஆவணங்களைப் பகிர்ந்து, ஆவணங்களும் விலையும் பேசித் தீர்மானிக்கலாம்.", "k72": "விலை பேசித் தீர்மானிக்கலாம் · நேரடி உரிமையாளர் (வெளியூர் &amp; நிறுவன வாங்குவோர்)", "k73": "முன்பதிவின் பேரில் நிலத்தைப் பார்வையிடலாம்", "k74": "தீவிர விசாரணைகளுக்கு ஆவணங்கள் பகிரப்படும்", "k75": "அழைக்க", "k76": "இப்போதே அழைக்க <span class=\"arr\">→</span>", "k77": "பகுதி வரைபடம் ↗", "k78": "அரூர் வட்டம், தருமபுரி மாவட்டம், தமிழ்நாடு 636906"};
+const EN={}; document.querySelectorAll('[data-i]').forEach(el=>EN[el.dataset.i]=el.innerHTML);
+CAPS.en=caps;
+const WA={en:'Hello, I am interested in the Theerthamalai highway land. Please share more details.',ta:'வணக்கம், தீர்த்தமலை நெடுஞ்சாலை நிலம் குறித்து அறிய விரும்புகிறேன். விவரங்களைப் பகிரவும்.'};
+const META={en:{title:'Theerthamalai Highway Land',h1:'Theerthamalai',btn:'தமிழ்',sub:'ta'},ta:{title:'தீர்த்தமலை நெடுஞ்சாலை நிலம்',h1:'தீர்த்தமலை',btn:'English',sub:'en'}};
+const langBtn=$('#langBtn');
+function setLang(l,first){
+  document.documentElement.lang=l==='ta'?'ta':'en';
+  const dict=l==='ta'?TA:EN;
+  document.querySelectorAll('[data-i]').forEach(el=>{const v=dict[el.dataset.i];if(v!=null)el.innerHTML=v});
+  const sub=document.querySelector('.hero .tamil'); if(sub) sub.lang=META[l].sub;
+  tr.innerHTML=TICK[l]+TICK[l];
+  letters(META[l].h1); document.title=META[l].title;
+  langBtn.textContent=META[l].btn; langBtn.lang=l==='ta'?'en':'ta';
+  langBtn.setAttribute('aria-label',l==='ta'?'View in English':'தமிழில் பார்க்க');
+  const cs=CAPS[l]; document.querySelectorAll('#strip figure').forEach((f,idx)=>{const img=f.querySelector('img');if(!img)return;const n=+img.dataset.n-1;const c=cs[n];img.alt=c;f.querySelector('figcaption').textContent=l==='ta'?c:c.toUpperCase();f.querySelector('button.open').setAttribute('aria-label',(l==='ta'?'படத்தைத் திற: ':'Open photo: ')+c)});
+  const vc=document.querySelector('#strip video'); if(vc) vc.parentElement.querySelector('figcaption').textContent=l==='ta'?'காணொளி · தீர்த்தகிரீஸ்வரர் மலைக்கோவில்':'VIDEO · THEERTHAGIRISHWARAR HILL TEMPLE';
+  const wa='https://wa.me/918610402734?text='+encodeURIComponent(WA[l]); $('#waBtn').href=wa; $('#waLine').href=wa;
+  try{localStorage.setItem('lang',l)}catch(_){}
+  try{const u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u)}catch(_){}
+}
+langBtn.onclick=()=>setLang(document.documentElement.lang==='ta'?'en':'ta');
+let L0='en'; try{const q=new URLSearchParams(location.search).get('lang');const s=localStorage.getItem('lang');L0=q||s||((navigator.language||'').startsWith('ta')?'ta':'en')}catch(_){}
+setLang(L0==='ta'?'ta':'en',true);
+})();
+</script>
+
+</body>
+</html>
