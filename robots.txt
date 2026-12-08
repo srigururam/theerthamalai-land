@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://srigururam.github.io/theerthamalai-land/sitemap.xml
