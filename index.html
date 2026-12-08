@@ -551,6 +551,7 @@ function drawTape(p){const i=Math.min(NF-1,Math.round(p*(NF-1)));if(i===shown)re
   const rf=tw>th?Math.min(tw/im.naturalWidth,th/im.naturalHeight):Math.max(tw/im.naturalWidth,th/im.naturalHeight);
   const fw=im.naturalWidth*rf, fh=im.naturalHeight*rf;
   tcx.drawImage(im,(tw-fw)/2,(th-fh)/2,fw,fh);
+  if(tw>th){const x0=(tw-fw)/2,g=tcx.createLinearGradient(x0,0,x0+fw,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.18,'rgba(0,0,0,1)');g.addColorStop(.82,'rgba(0,0,0,1)');g.addColorStop(1,'rgba(0,0,0,0)');tcx.globalCompositeOperation='destination-in';tcx.fillStyle=g;tcx.fillRect(x0,0,fw,th);tcx.globalCompositeOperation='source-over'}
   if(frames[i])shown=i}
 
 /* hill canvas */
