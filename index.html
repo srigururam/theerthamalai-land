@@ -566,7 +566,8 @@ const onNav=()=>{
   if(fab) fab.classList.toggle('show',scrollY>420);
 };
 onNav(); addEventListener('scroll',onNav,{passive:true});
-const qMsg=()=>{const n=($('#qfName')?.value||'').trim()||'Interested Buyer',c=($('#qfCity')?.value||'').trim()||'Outstation',u=$('#qfUse')?.value||'Land Enquiry';return `Hello, I am ${n} from ${c}. Interested in the 10.30-acre (~810 ft SH-6A frontage) Theerthamalai land (theerthamalailand.com) for: ${u}. Please share the location pin and details.`};
+const srcTag=(()=>{try{const s=new URLSearchParams(location.search).get('src');return s?` [via ${s}]`:''}catch(_){return ''}})();
+const qMsg=()=>{const n=($('#qfName')?.value||'').trim()||'Interested Buyer',c=($('#qfCity')?.value||'').trim()||'Outstation',u=$('#qfUse')?.value||'Land Enquiry';return `Hello, I am ${n} from ${c}. Interested in the 10.30-acre (~810 ft SH-6A frontage) Theerthamalai land (theerthamalailand.com) for: ${u}. Please share the location pin and details.${srcTag}`};
 $('#qfWa')?.addEventListener('click',()=>window.open('https://wa.me/918610402734?text='+encodeURIComponent(qMsg()),'_blank','noopener'));
 $('#qfMail')?.addEventListener('click',()=>location.href='mailto:hsramakrishnan1965@gmail.com?subject='+encodeURIComponent('Enquiry: Theerthamalai 10.30-Acre Land')+'&body='+encodeURIComponent(qMsg()));
 
@@ -816,7 +817,8 @@ function setLang(l,first){
   langBtn.setAttribute('aria-label',l==='ta'?'View in English':'தமிழில் பார்க்க');
   const cs=CAPS[l]; document.querySelectorAll('#strip figure').forEach((f,idx)=>{const img=f.querySelector('img');if(!img)return;const n=+img.dataset.n-1;const c=cs[n];img.alt=c;f.querySelector('figcaption').textContent=l==='ta'?c:c.toUpperCase();f.querySelector('button.open').setAttribute('aria-label',(l==='ta'?'படத்தைத் திற: ':'Open photo: ')+c)});
   const vc=document.querySelector('#strip video'); if(vc) vc.parentElement.querySelector('figcaption').textContent=l==='ta'?'காணொளி · தீர்த்தகிரீஸ்வரர் மலைக்கோவில்':'VIDEO · THEERTHAGIRISHWARAR HILL TEMPLE';
-  const wa='https://wa.me/918610402734?text='+encodeURIComponent(WA[l]); $('#waBtn').href=wa; $('#waLine').href=wa;
+  const wa='https://wa.me/918610402734?text='+encodeURIComponent(WA[l]+srcTag); $('#waBtn').href=wa; $('#waLine').href=wa;
+  const fwa=document.querySelector('#fab .fwa'); if(fwa) fwa.href=wa;
   try{localStorage.setItem('lang',l)}catch(_){}
   try{const u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u)}catch(_){}
 }
